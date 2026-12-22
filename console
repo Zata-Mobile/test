@@ -1,0 +1,19 @@
+ZataBug / /players/profile / HTTP 200 / found=true
+hat: 未検出
+cape: response.player.profile.cape = skulk
+scarf: 未検出
+
+ZataBug / /accounts/stats/username / HTTP 200 / found=?
+hat: 未検出
+cape: 未検出
+scarf: 未検出
+
+VeXxrep / /players/profile / HTTP 200 / found=true
+hat: 未検出
+cape: response.player.profile.cape = migration
+scarf: 未検出
+
+VeXxrep / /accounts/stats/username / HTTP 200 / found=?
+hat: 未検出
+cape: 未検出
+scarf: 未検出
