@@ -1,9 +1,37 @@
+ZataBug↓
 HTTP 200
-response.username = ZataBug
-response.skin = endoskeleton
-response.cape = skulk
-response.hat = cap
-response.glasses = monocle
-response.scarf = rainbow-scarf
-response.effects.aura = none
-response.effects.trail = none
+対象: ZataBug
+found: true
+--- 取得できた項目 ---
+response.player.profile.username = ZataBug
+response.player.profile.skin = endoskeleton
+response.player.profile.cape = skulk
+response.player.creator.username = ZataBug
+--- 見つからなかった項目 ---
+color
+hat
+glasses
+scarf
+pet
+emotes
+aura
+trail
+
+remlin↓
+HTTP 200
+対象: remlin
+found: true
+--- 取得できた項目 ---
+response.player.profile.username = remlin
+response.player.profile.skin = remlin
+response.player.profile.cape = diamond-sword
+response.player.creator.username = remlin
+--- 見つからなかった項目 ---
+color
+hat
+glasses
+scarf
+pet
+emotes
+aura
+trail
