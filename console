@@ -1,93 +1,83 @@
 {
   "test": "Miniblox server owner existence check",
-  "checkedAt": "2026-12-23T09:17:02.636Z",
+  "checkedAt": "2026-12-23T10:49:11.623Z",
   "credentialsSent": false,
   "summary": {
-    "serverCount": 114,
-    "uniqueOwnerCount": 67,
-    "activeServerCount": 81,
-    "activeOwnerCount": 43,
+    "serverCount": 110,
+    "uniqueOwnerCount": 62,
+    "activeServerCount": 77,
+    "activeOwnerCount": 39,
     "ownerProfilesChecked": 12,
     "foundProfiles": 12,
     "missingProfiles": 0
   },
   "activeServers": [
     {
-      "id": "planet-2knqn-hppvx",
-      "planetId": 3046973,
-      "worldName": "\\flair\\ Crystal PvP \\reset\\\\jumble\\a",
-      "ownerUsername": "peruru",
-      "playerCount": 6,
-      "maxPlayers": 56,
-      "category": "planets",
-      "worldType": "FLAT"
-    },
-    {
-      "id": "planet-2knqn-vdvgm",
-      "planetId": 3124620,
-      "worldName": "Creative mode!",
-      "ownerUsername": "GoldZombie.z2y0",
-      "playerCount": 4,
-      "maxPlayers": 24,
-      "category": "planets",
-      "worldType": "FLAT"
-    },
-    {
       "id": "large-7j7ls-hdm2v",
       "planetId": 3082857,
       "worldName": "NEW KIT PVP JAPAN",
       "ownerUsername": "lovenium",
-      "playerCount": 17,
+      "playerCount": 15,
       "maxPlayers": 48,
       "category": "planets",
       "worldType": "VOID"
     },
     {
-      "id": "large-7j7ls-gqn5h",
-      "planetId": null,
-      "worldName": "♾ Infinity (Easy)",
-      "ownerUsername": null,
-      "playerCount": 6,
-      "maxPlayers": 16,
-      "category": "survival",
+      "id": "planet-2knqn-czc42",
+      "planetId": 3121324,
+      "worldName": "\\b\\\\White+white\\Team \\Blue+blue\\SMP\\White+white\\S1",
+      "ownerUsername": "N0TM4T33N14",
+      "playerCount": 2,
+      "maxPlayers": 32,
+      "category": "planets",
       "worldType": "NORMAL"
     },
     {
-      "id": "large-7j7ls-zxpht",
+      "id": "medium-hjwfm-gfxmh",
       "planetId": null,
-      "worldName": "🌒 Eclipse (Normal)",
+      "worldName": "Blitz Build",
       "ownerUsername": null,
-      "playerCount": 1,
-      "maxPlayers": 16,
-      "category": "survival",
-      "worldType": "NORMAL"
-    },
-    {
-      "id": "large-7j7ls-54drb",
-      "planetId": null,
-      "worldName": "🌈 Radiance (Superflat)",
-      "ownerUsername": null,
-      "playerCount": 14,
-      "maxPlayers": 40,
-      "category": "creative",
-      "worldType": "FLAT"
+      "playerCount": 4,
+      "maxPlayers": 8,
+      "category": "blitzbuild",
+      "worldType": "VOID"
     },
     {
       "id": "large-7j7ls-69rgb",
       "planetId": null,
       "worldName": "🌟 Starhaven (Normal)",
       "ownerUsername": null,
-      "playerCount": 9,
+      "playerCount": 3,
       "maxPlayers": 16,
       "category": "survival",
       "worldType": "NORMAL"
+    },
+    {
+      "id": "planet-2knqn-hd2vg",
+      "planetId": 3112868,
+      "worldName": "Mrfrench testing sv",
+      "ownerUsername": "Mystic",
+      "playerCount": 2,
+      "maxPlayers": 64,
+      "category": "planets",
+      "worldType": "FLAT"
+    },
+    {
+      "id": "medium-hjwfm-j9lxl",
+      "planetId": null,
+      "worldName": "Parkour Spiral",
+      "ownerUsername": null,
+      "playerCount": 2,
+      "maxPlayers": 30,
+      "category": "parkour",
+      "worldType": "VOID"
     },
     {
       "id": "large-7j7ls-c8sjp",
       "planetId": 3092789,
       "worldName": "\\aqua+snow\\𝐓𝐇𝐄 𝐊𝐈𝐍𝐆 𝐒𝐌𝐏: 𝐄𝐕𝐎𝐋𝐕𝐄𝐃❄",
       "ownerUsername": "TheKingSMPBot",
-      "playerCount": 11,
+      "playerCount": 12,
       "maxPlayers": 40,
       "category": "planets",
       "worldType": "NORMAL"
@@ -97,93 +87,83 @@
       "planetId": 3116184,
       "worldName": "\\aqua+blue\\Parkuor \\shinyup\\\\red+black\\\\jumble\\ccc",
       "ownerUsername": "GentleUnicorn.zPx3",
-      "playerCount": 7,
+      "playerCount": 6,
       "maxPlayers": 48,
       "category": "planets",
       "worldType": "FLAT"
     },
     {
-      "id": "planet-2knqn-7qx7x",
-      "planetId": 2993647,
-      "worldName": "Survival, but breaking 1 block drops 64 items real",
-      "ownerUsername": "shark_thong_minh_vn",
+      "id": "large-7j7ls-k7xxh",
+      "planetId": null,
+      "worldName": "🌍 Terra (Normal)",
+      "ownerUsername": null,
       "playerCount": 1,
-      "maxPlayers": 40,
-      "category": "planets",
+      "maxPlayers": 16,
+      "category": "survival",
       "worldType": "NORMAL"
+    },
+    {
+      "id": "medium-hjwfm-8rkpt",
+      "planetId": null,
+      "worldName": "EggWars Quads",
+      "ownerUsername": null,
+      "playerCount": 14,
+      "maxPlayers": 16,
+      "category": "eggwars",
+      "worldType": "VOID"
     },
     {
       "id": "large-7j7ls-52wbf",
       "planetId": null,
       "worldName": "🚀 Odyssey (Easy)",
       "ownerUsername": null,
-      "playerCount": 3,
+      "playerCount": 2,
       "maxPlayers": 16,
       "category": "survival",
       "worldType": "NORMAL"
     },
     {
-      "id": "planet-2knqn-bjzqt",
-      "planetId": 3070106,
-      "worldName": "\\glow\\\\shinyup\\\\red\\LAPATA SMP || S4 [LifeSteal]",
-      "ownerUsername": "GameM4N_x0s",
+      "id": "planet-2knqn-nzszv",
+      "planetId": 3124538,
+      "worldName": "Parkour(join get op loot)",
+      "ownerUsername": "Prince_194",
       "playerCount": 1,
-      "maxPlayers": 40,
+      "maxPlayers": 24,
       "category": "planets",
+      "worldType": "FLAT"
+    },
+    {
+      "id": "large-7j7ls-2bpvj",
+      "planetId": null,
+      "worldName": "⚔️ Valor (Peaceful)",
+      "ownerUsername": null,
+      "playerCount": 1,
+      "maxPlayers": 16,
+      "category": "survival",
       "worldType": "NORMAL"
+    },
+    {
+      "id": "planet-2knqn-hj4h9",
+      "planetId": 3125728,
+      "worldName": "karam777",
+      "ownerUsername": "karam777.555",
+      "playerCount": 2,
+      "maxPlayers": 2,
+      "category": "planets",
+      "worldType": "ONEBLOCK"
     },
     {
       "id": "planet-2knqn-fxmzg",
       "planetId": 2970905,
       "worldName": "\\gray+lightgray\\\\shiny\\Stone Drops OP Items",
       "ownerUsername": "Pak_Muhammad_Ayaan6",
-      "playerCount": 3,
+      "playerCount": 4,
       "maxPlayers": 31,
       "category": "planets",
       "worldType": "NORMAL"
-    },
-    {
-      "id": "planet-2knqn-hhbdx",
-      "planetId": 3073851,
-      "worldName": "\\red+white\\UnstableSMP\\lime+cyan\\ (Season 4)",
-      "ownerUsername": "Not_DashSMP",
-      "playerCount": 16,
-      "maxPlayers": 40,
-      "category": "planets",
-      "worldType": "NORMAL"
-    },
-    {
-      "id": "planet-2knqn-2qz9z",
-      "planetId": 3101574,
-      "worldName": "\\shiny\\\\white\\WELCOME TO PVP LEAGACY \\gold\\ (S2)🏆",
-      "ownerUsername": "Itz_RegBlack_",
-      "playerCount": 1,
-      "maxPlayers": 40,
-      "category": "planets",
-      "worldType": "FLAT"
     }
   ],
   "profiles": [
-    {
-      "requestedName": "peruru",
-      "httpStatus": 200,
-      "found": true,
-      "uuid": "04c348b5-eae8-47e5-8c65-1e499098a5fb",
-      "canonicalName": "peruru",
-      "nameChanged": false,
-      "skin": "hutao",
-      "cape": "creator"
-    },
-    {
-      "requestedName": "GoldZombie.z2y0",
-      "httpStatus": 200,
-      "found": true,
-      "uuid": "5ed33197-f72c-4a16-a3ce-2b30a8cad580",
-      "canonicalName": "GoldZombie.z2y0",
-      "nameChanged": false,
-      "skin": "chris",
-      "cape": "none"
-    },
     {
       "requestedName": "lovenium",
       "httpStatus": 200,
@@ -193,6 +173,26 @@
       "nameChanged": false,
       "skin": "holly",
       "cape": "amethyst"
+    },
+    {
+      "requestedName": "N0TM4T33N14",
+      "httpStatus": 200,
+      "found": true,
+      "uuid": "4d9d7ae5-1f36-48b8-8471-6bb27ea8fd3c",
+      "canonicalName": "N0TM4T33N14",
+      "nameChanged": false,
+      "skin": "panda",
+      "cape": "heart"
+    },
+    {
+      "requestedName": "Mystic",
+      "httpStatus": 200,
+      "found": true,
+      "uuid": "3c2aca5e-63a5-4cd3-a552-c5bb293c78ac",
+      "canonicalName": "Mystic",
+      "nameChanged": false,
+      "skin": "custom:3c2aca5e-63a5-4cd3-a552-c5bb293c78ac",
+      "cape": "skulk"
     },
     {
       "requestedName": "TheKingSMPBot",
@@ -215,24 +215,24 @@
       "cape": "crimson-voyager"
     },
     {
-      "requestedName": "shark_thong_minh_vn",
+      "requestedName": "Prince_194",
       "httpStatus": 200,
       "found": true,
-      "uuid": "fd19121b-22af-40bd-a96d-2bd0af5083ba",
-      "canonicalName": "shark_thong_minh_vn",
+      "uuid": "4a19fff4-8dea-4e53-8804-62736a16ce22",
+      "canonicalName": "Prince_194",
       "nameChanged": false,
-      "skin": "tester",
-      "cape": "frost-crystal"
+      "skin": "corrupted",
+      "cape": "cow"
     },
     {
-      "requestedName": "GameM4N_x0s",
+      "requestedName": "karam777.555",
       "httpStatus": 200,
       "found": true,
-      "uuid": "50d677e5-caee-4092-b3ff-53872ad04004",
-      "canonicalName": "GameM4N_x0s",
+      "uuid": "c04d1be8-c79a-44d1-8bb0-94f2f8ea8320",
+      "canonicalName": "karam777.555",
       "nameChanged": false,
-      "skin": "zane",
-      "cape": "cow"
+      "skin": "apex",
+      "cape": "grass-block"
     },
     {
       "requestedName": "Pak_Muhammad_Ayaan6",
@@ -245,6 +245,16 @@
       "cape": "skulk"
     },
     {
+      "requestedName": "DarkWhisper",
+      "httpStatus": 200,
+      "found": true,
+      "uuid": "422cd9fb-d1d3-4ce1-8d1d-ddb59171ab0e",
+      "canonicalName": "DarkWhisper",
+      "nameChanged": false,
+      "skin": "seraphina",
+      "cape": "emerald-sword"
+    },
+    {
       "requestedName": "Not_DashSMP",
       "httpStatus": 200,
       "found": true,
@@ -255,34 +265,24 @@
       "cape": "icicle"
     },
     {
-      "requestedName": "Itz_RegBlack_",
+      "requestedName": "Matrix_78",
       "httpStatus": 200,
       "found": true,
-      "uuid": "0a6f76b2-bf36-4ee5-b54c-8d5a1400a017",
-      "canonicalName": "Itz_RegBlack_",
+      "uuid": "1db67043-2a24-4dcc-968a-b976690b7a62",
+      "canonicalName": "Matrix_78",
       "nameChanged": false,
-      "skin": "cody",
-      "cape": "crimson-voyager"
+      "skin": "suit",
+      "cape": "creator"
     },
     {
-      "requestedName": "deadatlantis",
+      "requestedName": "Twisted_Warden",
       "httpStatus": 200,
       "found": true,
-      "uuid": "8b022b68-4183-4667-a086-cb0dca3d2b65",
-      "canonicalName": "deadatlantis",
+      "uuid": "fd8749e5-e3d5-479b-90be-683e11f0c0d9",
+      "canonicalName": "Twisted_Warden",
       "nameChanged": false,
       "skin": "vain",
-      "cape": "withered"
-    },
-    {
-      "requestedName": "wemmbuv2",
-      "httpStatus": 200,
-      "found": true,
-      "uuid": "05f6df2f-505b-4901-8b2f-5c5819f51d18",
-      "canonicalName": "wemmbuv2",
-      "nameChanged": false,
-      "skin": "chris",
-      "cape": "wooden-sword"
+      "cape": "skulk"
     }
   ]
 }
