@@ -1,846 +1,297 @@
 {
-  "test": "Miniblox all public server owners",
-  "checkedAt": "2026-12-23T10:55:14.424Z",
+  "test": "Miniblox public leaderboard probe",
+  "checkedAt": "2026-12-23T11:30:11.918Z",
   "credentialsSent": false,
-  "stoppedByRateLimit": false,
-  "summary": {
-    "serverCount": 112,
-    "uniqueOwners": 63,
-    "checked": 63,
-    "found": 63,
-    "notFound": 0,
-    "missingUuid": 0,
-    "nameChanges": 0
+  "request": {
+    "source": "kitpvp",
+    "type": "kills"
   },
-  "records": [
-    {
-      "requestedName": "lovenium",
-      "status": 200,
-      "found": true,
-      "uuid": "b57d7d24-e430-4451-98ff-899d0e8d80ad",
-      "currentName": "lovenium",
-      "nameChanged": false,
-      "skin": "holly",
-      "cape": "amethyst",
-      "serverIds": [
-        "large-7j7ls-hdm2v"
-      ]
-    },
-    {
-      "requestedName": "N0TM4T33N14",
-      "status": 200,
-      "found": true,
-      "uuid": "4d9d7ae5-1f36-48b8-8471-6bb27ea8fd3c",
-      "currentName": "N0TM4T33N14",
-      "nameChanged": false,
-      "skin": "panda",
-      "cape": "heart",
-      "serverIds": [
-        "planet-2knqn-czc42"
-      ]
-    },
-    {
-      "requestedName": "Mystic",
-      "status": 200,
-      "found": true,
-      "uuid": "3c2aca5e-63a5-4cd3-a552-c5bb293c78ac",
-      "currentName": "Mystic",
-      "nameChanged": false,
-      "skin": "custom:3c2aca5e-63a5-4cd3-a552-c5bb293c78ac",
-      "cape": "skulk",
-      "serverIds": [
-        "planet-2knqn-hd2vg",
-        "planet:2950986"
-      ]
-    },
-    {
-      "requestedName": "TheKingSMPBot",
-      "status": 200,
-      "found": true,
-      "uuid": "037bf67e-58df-45c5-bcb0-3d83ae2f9c4c",
-      "currentName": "TheKingSMPBot",
-      "nameChanged": false,
-      "skin": "custom:037bf67e-58df-45c5-bcb0-3d83ae2f9c4c",
-      "cape": "none",
-      "serverIds": [
-        "large-7j7ls-c8sjp"
-      ]
-    },
-    {
-      "requestedName": "GentleUnicorn.zPx3",
-      "status": 200,
-      "found": true,
-      "uuid": "d42ccce4-21a2-4e4a-b345-ca798db0f4d4",
-      "currentName": "GentleUnicorn.zPx3",
-      "nameChanged": false,
-      "skin": "apex",
-      "cape": "crimson-voyager",
-      "serverIds": [
-        "planet-2knqn-ncq9p",
-        "planet-2knqn-gjkrt"
-      ]
-    },
-    {
-      "requestedName": "Nav_op",
-      "status": 200,
-      "found": true,
-      "uuid": "df367e14-a4e5-453e-ac80-ad12281784ad",
-      "currentName": "Nav_op",
-      "nameChanged": false,
-      "skin": "aether",
-      "cape": "creator",
-      "serverIds": [
-        "planet-2knqn-hmrvm",
-        "planet-2knqn-4cgfq"
-      ]
-    },
-    {
-      "requestedName": "hamza3mk000",
-      "status": 200,
-      "found": true,
-      "uuid": "086ae6cd-931a-4f7e-a737-6e3f0ae7d861",
-      "currentName": "hamza3mk000",
-      "nameChanged": false,
-      "skin": "levi",
-      "cape": "galaxy",
-      "serverIds": [
-        "planet-2knqn-r6hrr"
-      ]
-    },
-    {
-      "requestedName": "Pak_Muhammad_Ayaan6",
-      "status": 200,
-      "found": true,
-      "uuid": "19ed9c3f-1c40-4b1f-9814-ed710e8145f0",
-      "currentName": "Pak_Muhammad_Ayaan6",
-      "nameChanged": false,
-      "skin": "suit",
-      "cape": "skulk",
-      "serverIds": [
-        "planet-2knqn-fxmzg"
-      ]
-    },
-    {
-      "requestedName": "DarkWhisper",
-      "status": 200,
-      "found": true,
-      "uuid": "422cd9fb-d1d3-4ce1-8d1d-ddb59171ab0e",
-      "currentName": "DarkWhisper",
-      "nameChanged": false,
-      "skin": "seraphina",
-      "cape": "emerald-sword",
-      "serverIds": [
-        "planet-2knqn-gh4h6"
-      ]
-    },
-    {
-      "requestedName": "Not_DashSMP",
-      "status": 200,
-      "found": true,
-      "uuid": "70f174ab-df39-4cac-8a30-5d3bed0cccac",
-      "currentName": "Not_DashSMP",
-      "nameChanged": false,
-      "skin": "aether",
-      "cape": "icicle",
-      "serverIds": [
-        "planet-2knqn-hhbdx"
-      ]
-    },
-    {
-      "requestedName": "Matrix_78",
-      "status": 200,
-      "found": true,
-      "uuid": "1db67043-2a24-4dcc-968a-b976690b7a62",
-      "currentName": "Matrix_78",
-      "nameChanged": false,
-      "skin": "suit",
-      "cape": "creator",
-      "serverIds": [
-        "planet-2knqn-qph77"
-      ]
-    },
-    {
-      "requestedName": "__Atyuttamakridaka__",
-      "status": 200,
-      "found": true,
-      "uuid": "3868aa23-13a1-46d2-b295-734e40101d02",
-      "currentName": "__Atyuttamakridaka__",
-      "nameChanged": false,
-      "skin": "custom:3868aa23-13a1-46d2-b295-734e40101d02",
-      "cape": "candy-stripe",
-      "serverIds": [
-        "planet-2knqn-l8t9b"
-      ]
-    },
-    {
-      "requestedName": "GameM4N_x0s",
-      "status": 200,
-      "found": true,
-      "uuid": "50d677e5-caee-4092-b3ff-53872ad04004",
-      "currentName": "GameM4N_x0s",
-      "nameChanged": false,
-      "skin": "zane",
-      "cape": "cow",
-      "serverIds": [
-        "planet-2knqn-7gt8d"
-      ]
-    },
-    {
-      "requestedName": "ivo",
-      "status": 200,
-      "found": true,
-      "uuid": "286dca4c-5d6b-4fbd-8bc9-02cfc6873598",
-      "currentName": "ivo",
-      "nameChanged": false,
-      "skin": "custom:286dca4c-5d6b-4fbd-8bc9-02cfc6873598",
-      "cape": "iron-sword",
-      "serverIds": [
-        "planet-2knqn-rkl9g"
-      ]
-    },
-    {
-      "requestedName": "TheWinner711",
-      "status": 200,
-      "found": true,
-      "uuid": "6cdfec45-ba2b-4430-8822-bc9d31ca11d0",
-      "currentName": "TheWinner711",
-      "nameChanged": false,
-      "skin": "panda",
-      "cape": "candy-stripe",
-      "serverIds": [
-        "large-7j7ls-6ffsm"
-      ]
-    },
-    {
-      "requestedName": "ReinaGataLindaN",
-      "status": 200,
-      "found": true,
-      "uuid": "588607ec-adf4-481b-9745-b84ac7ae50b6",
-      "currentName": "ReinaGataLindaN",
-      "nameChanged": false,
-      "skin": "katie",
-      "cape": "bao",
-      "serverIds": [
-        "planet-2knqn-flld7"
-      ]
-    },
-    {
-      "requestedName": "xVECTOR_altx",
-      "status": 200,
-      "found": true,
-      "uuid": "4feeb7ab-664d-4a7a-a59b-f3f87e1ec73f",
-      "currentName": "xVECTOR_altx",
-      "nameChanged": false,
-      "skin": "snow-scout",
-      "cape": "heart",
-      "serverIds": [
-        "planet-2knqn-rtrwm"
-      ]
-    },
-    {
-      "requestedName": "toxicsniper",
-      "status": 200,
-      "found": true,
-      "uuid": "66e25d51-2867-44c4-b914-aebbd4bd8e6c",
-      "currentName": "toxicsniper",
-      "nameChanged": false,
-      "skin": "transformer",
-      "cape": "frost-trail",
-      "serverIds": [
-        "planet-2knqn-dxphc"
-      ]
-    },
-    {
-      "requestedName": "MMA_gaming",
-      "status": 200,
-      "found": true,
-      "uuid": "49512b34-5b80-4dfb-99a2-11b50552ce9e",
-      "currentName": "MMA_gaming",
-      "nameChanged": false,
-      "skin": "glory",
-      "cape": "amethyst",
-      "serverIds": [
-        "planet-2knqn-v7fnd"
-      ]
-    },
-    {
-      "requestedName": "peruru",
-      "status": 200,
-      "found": true,
-      "uuid": "04c348b5-eae8-47e5-8c65-1e499098a5fb",
-      "currentName": "peruru",
-      "nameChanged": false,
-      "skin": "hutao",
-      "cape": "creator",
-      "serverIds": [
-        "large-7j7ls-gxd7v"
-      ]
-    },
-    {
-      "requestedName": "Ashleen",
-      "status": 200,
-      "found": true,
-      "uuid": "f2c0eae2-f8c3-45cf-ab55-2a89cdf2b67a",
-      "currentName": "Ashleen",
-      "nameChanged": false,
-      "skin": "heather",
-      "cape": "cloud",
-      "serverIds": [
-        "planet-2knqn-mb949"
-      ]
-    },
-    {
-      "requestedName": "Mia_The_Grappler",
-      "status": 200,
-      "found": true,
-      "uuid": "16f69450-ce12-43ff-824d-b20452ca2ed7",
-      "currentName": "Mia_The_Grappler",
-      "nameChanged": false,
-      "skin": "hutao",
-      "cape": "stone-sword",
-      "serverIds": [
-        "planet-2knqn-rmlnj"
-      ]
-    },
-    {
-      "requestedName": "severbright",
-      "status": 200,
-      "found": true,
-      "uuid": "8847ffcd-a3f6-4d7e-ac2a-e8466a028e1d",
-      "currentName": "severbright",
-      "nameChanged": false,
-      "skin": "corrupted",
-      "cape": "candy-stripe",
-      "serverIds": [
-        "planet-2knqn-mww8p"
-      ]
-    },
-    {
-      "requestedName": "ItzFrostyNation",
-      "status": 200,
-      "found": true,
-      "uuid": "f538d2d8-0460-4479-a33f-386fda427f14",
-      "currentName": "ItzFrostyNation",
-      "nameChanged": false,
-      "skin": "aether",
-      "cape": "frost-trail",
-      "serverIds": [
-        "large-7j7ls-v47ds"
-      ]
-    },
-    {
-      "requestedName": "Wb_xEduOP71x_dW",
-      "status": 200,
-      "found": true,
-      "uuid": "fcd07ace-e49b-4ff9-a9cc-82a6d6837986",
-      "currentName": "Wb_xEduOP71x_dW",
-      "nameChanged": false,
-      "skin": "cody",
-      "cape": "migration",
-      "serverIds": [
-        "planet-2knqn-t5mlj"
-      ]
-    },
-    {
-      "requestedName": "Twisted_Warden",
-      "status": 200,
-      "found": true,
-      "uuid": "fd8749e5-e3d5-479b-90be-683e11f0c0d9",
-      "currentName": "Twisted_Warden",
-      "nameChanged": false,
-      "skin": "vain",
-      "cape": "skulk",
-      "serverIds": [
-        "planet-2knqn-27t7v"
-      ]
-    },
-    {
-      "requestedName": "ItzEarth",
-      "status": 200,
-      "found": true,
-      "uuid": "bc835a07-c6bb-4a7d-a995-3dd4898c072f",
-      "currentName": "ItzEarth",
-      "nameChanged": false,
-      "skin": "cody",
-      "cape": "heart",
-      "serverIds": [
-        "planet-2knqn-pcf8s"
-      ]
-    },
-    {
-      "requestedName": "MEGA_KING",
-      "status": 200,
-      "found": true,
-      "uuid": "1067aac8-5abe-4d03-ac66-f437885adc60",
-      "currentName": "MEGA_KING",
-      "nameChanged": false,
-      "skin": "vindicate",
-      "cape": "skulk",
-      "serverIds": [
-        "planet-2knqn-cv9fj"
-      ]
-    },
-    {
-      "requestedName": "_GreenGhost_",
-      "status": 200,
-      "found": true,
-      "uuid": "a85a9c0e-fda0-4ffc-a1e9-ca739031f77e",
-      "currentName": "_GreenGhost_",
-      "nameChanged": false,
-      "skin": "techno",
-      "cape": "migration",
-      "serverIds": [
-        "planet-2knqn-j4p5h"
-      ]
-    },
-    {
-      "requestedName": "SURJA_GAMER_IN_NEPAL",
-      "status": 200,
-      "found": true,
-      "uuid": "e0da1bfe-cda4-4583-8174-36946946feb9",
-      "currentName": "SURJA_GAMER_IN_NEPAL",
-      "nameChanged": false,
-      "skin": "techno",
-      "cape": "heart",
-      "serverIds": [
-        "planet-2knqn-7qvr5"
-      ]
-    },
-    {
-      "requestedName": "ItzRedx",
-      "status": 200,
-      "found": true,
-      "uuid": "2f014f05-6412-4894-9d16-fc0dbab16298",
-      "currentName": "ItzRedx",
-      "nameChanged": false,
-      "skin": "apex",
-      "cape": "emerald-sword",
-      "serverIds": [
-        "planet-2knqn-rxnh4"
-      ]
-    },
-    {
-      "requestedName": "Tahir_123",
-      "status": 200,
-      "found": true,
-      "uuid": "abe64ccb-8146-4184-9f20-ff67eb6387b9",
-      "currentName": "Tahir_123",
-      "nameChanged": false,
-      "skin": "cody",
-      "cape": "snowglobe",
-      "serverIds": [
-        "planet-2knqn-qgrp9"
-      ]
-    },
-    {
-      "requestedName": "MineTrumps",
-      "status": 200,
-      "found": true,
-      "uuid": "b7009e75-5148-4c4e-b71a-a41d5ea3cdd0",
-      "currentName": "MineTrumps",
-      "nameChanged": false,
-      "skin": "custom:b7009e75-5148-4c4e-b71a-a41d5ea3cdd0",
-      "cape": "customcape:b7009e75-5148-4c4e-b71a-a41d5ea3cdd0",
-      "serverIds": [
-        "planet-2knqn-c2cb7",
-        "planet:2940487"
-      ]
-    },
-    {
-      "requestedName": "Xx_Ryu_xX",
-      "status": 200,
-      "found": true,
-      "uuid": "587ae56f-69fa-4a57-8b46-9f33cad47609",
-      "currentName": "Xx_Ryu_xX",
-      "nameChanged": false,
-      "skin": "vain",
-      "cape": "withered",
-      "serverIds": [
-        "planet-2knqn-s4r78"
-      ]
-    },
-    {
-      "requestedName": "Dough_Master980",
-      "status": 200,
-      "found": true,
-      "uuid": "d2ad6701-71fa-44d1-9bbf-b7f0d973554f",
-      "currentName": "Dough_Master980",
-      "nameChanged": false,
-      "skin": "apex",
-      "cape": "amethyst",
-      "serverIds": [
-        "planet-2knqn-zctc5"
-      ]
-    },
-    {
-      "requestedName": "Bane",
-      "status": 200,
-      "found": true,
-      "uuid": "93436594-6502-4192-a3d3-8bcc7802a28c",
-      "currentName": "Bane",
-      "nameChanged": false,
-      "skin": "vain",
-      "cape": "none",
-      "serverIds": [
-        "planet-2knqn-2492j"
-      ]
-    },
-    {
-      "requestedName": "StrangeMedusa.zHag",
-      "status": 200,
-      "found": true,
-      "uuid": "e905ac84-ceb9-4090-8e50-d1dceae7af06",
-      "currentName": "StrangeMedusa.zHag",
-      "nameChanged": false,
-      "skin": "galactus",
-      "cape": "skulk",
-      "serverIds": [
-        "large-7j7ls-9sfwn"
-      ]
-    },
-    {
-      "requestedName": "omgboy",
-      "status": 200,
-      "found": true,
-      "uuid": "f7e2b3c6-536f-4c54-9a4e-0a4c828f6016",
-      "currentName": "omgboy",
-      "nameChanged": false,
-      "skin": "james",
-      "cape": "grass-block",
-      "serverIds": [
-        "planet-2knqn-srxd4"
-      ]
-    },
-    {
-      "requestedName": "Jendral_Basuri",
-      "status": 200,
-      "found": true,
-      "uuid": "a13cabf3-7795-473a-9fab-2be0f4702c2c",
-      "currentName": "Jendral_Basuri",
-      "nameChanged": false,
-      "skin": "corrupted",
-      "cape": "none",
-      "serverIds": [
-        "planet-2knqn-xj2b4"
-      ]
-    },
-    {
-      "requestedName": "Avelynn_",
-      "status": 200,
-      "found": true,
-      "uuid": "82595436-4644-4520-9b07-34e0aade18ef",
-      "currentName": "Avelynn_",
-      "nameChanged": false,
-      "skin": "aurora",
-      "cape": "amethyst",
-      "serverIds": [
-        "planet-2knqn-h9mv9"
-      ]
-    },
-    {
-      "requestedName": "_GOJO_IS_BACK_",
-      "status": 200,
-      "found": true,
-      "uuid": "6271201b-c0ca-4eeb-bcc5-7c59ad8d85ea",
-      "currentName": "_GOJO_IS_BACK_",
-      "nameChanged": false,
-      "skin": "zane",
-      "cape": "amethyst",
-      "serverIds": [
-        "large-7j7ls-tb749"
-      ]
-    },
-    {
-      "requestedName": "KanusMaximus",
-      "status": 200,
-      "found": true,
-      "uuid": "e0823e40-a2ca-4d95-ab48-d96bafbfc041",
-      "currentName": "KanusMaximus",
-      "nameChanged": false,
-      "skin": "ethan",
-      "cape": "emerald-sword",
-      "serverIds": [
-        "planet:141097"
-      ]
-    },
-    {
-      "requestedName": "Backup_One",
-      "status": 200,
-      "found": true,
-      "uuid": "95cb9231-722a-42ce-9084-0fc721589bee",
-      "currentName": "Backup_One",
-      "nameChanged": false,
-      "skin": "custom:95cb9231-722a-42ce-9084-0fc721589bee",
-      "cape": "customcape:95cb9231-722a-42ce-9084-0fc721589bee",
-      "serverIds": [
-        "planet:1733845",
-        "planet:2907524",
-        "planet:2922450"
-      ]
-    },
-    {
-      "requestedName": "adamprop",
-      "status": 200,
-      "found": true,
-      "uuid": "25907d0b-fd39-40cc-b45b-b7aaa6c21fd2",
-      "currentName": "adamprop",
-      "nameChanged": false,
-      "skin": "custom:25907d0b-fd39-40cc-b45b-b7aaa6c21fd2",
-      "cape": "customcape:25907d0b-fd39-40cc-b45b-b7aaa6c21fd2",
-      "serverIds": [
-        "planet:2885914"
-      ]
-    },
-    {
-      "requestedName": "Sharp_not",
-      "status": 200,
-      "found": true,
-      "uuid": "55ad2d25-ea4e-45e3-9f7d-1112e98b068a",
-      "currentName": "Sharp_not",
-      "nameChanged": false,
-      "skin": "custom:55ad2d25-ea4e-45e3-9f7d-1112e98b068a",
-      "cape": "none",
-      "serverIds": [
-        "planet:2903203"
-      ]
-    },
-    {
-      "requestedName": "ShinyYeti",
-      "status": 200,
-      "found": true,
-      "uuid": "a489515f-91c5-4316-880b-a2ac29338b60",
-      "currentName": "ShinyYeti",
-      "nameChanged": false,
-      "skin": "custom:a489515f-91c5-4316-880b-a2ac29338b60",
-      "cape": "customcape:a489515f-91c5-4316-880b-a2ac29338b60",
-      "serverIds": [
-        "planet:2909340",
-        "planet:2952404"
-      ]
-    },
-    {
-      "requestedName": "Vector",
-      "status": 200,
-      "found": true,
-      "uuid": "ed4f65fa-16b4-4296-8d0f-88cf12b3d92e",
-      "currentName": "Vector",
-      "nameChanged": false,
-      "skin": "sushi",
-      "cape": "none",
-      "serverIds": [
-        "planet:2926016"
-      ]
-    },
-    {
-      "requestedName": "Bob",
-      "status": 200,
-      "found": true,
-      "uuid": "428fdf5b-c70e-487c-9522-022f40e9ddea",
-      "currentName": "Bob",
-      "nameChanged": false,
-      "skin": "custom:428fdf5b-c70e-487c-9522-022f40e9ddea",
-      "cape": "gold-sword",
-      "serverIds": [
-        "planet:2941648"
-      ]
-    },
-    {
-      "requestedName": "Subwoofer",
-      "status": 200,
-      "found": true,
-      "uuid": "1d3955dc-c424-40ea-a8a8-e2789035de6a",
-      "currentName": "Subwoofer",
-      "nameChanged": false,
-      "skin": "custom:1d3955dc-c424-40ea-a8a8-e2789035de6a",
-      "cape": "customcape:1d3955dc-c424-40ea-a8a8-e2789035de6a",
-      "serverIds": [
-        "planet:2951952"
-      ]
-    },
-    {
-      "requestedName": "chifuxx",
-      "status": 200,
-      "found": true,
-      "uuid": "59dfaefb-a5d5-49f6-95b7-954c1606801b",
-      "currentName": "chifuxx",
-      "nameChanged": false,
-      "skin": "custom:59dfaefb-a5d5-49f6-95b7-954c1606801b",
-      "cape": "customcape:59dfaefb-a5d5-49f6-95b7-954c1606801b",
-      "serverIds": [
-        "planet:2954823"
-      ]
-    },
-    {
-      "requestedName": "HackyH",
-      "status": 200,
-      "found": true,
-      "uuid": "199dc80c-5c69-479e-9075-eaff3284c2d5",
-      "currentName": "HackyH",
-      "nameChanged": false,
-      "skin": "custom:199dc80c-5c69-479e-9075-eaff3284c2d5",
-      "cape": "yin-yang",
-      "serverIds": [
-        "planet:2967329"
-      ]
-    },
-    {
-      "requestedName": "Maltheraden",
-      "status": 200,
-      "found": true,
-      "uuid": "60e1abea-f81f-4a14-a04e-53a021e02df9",
-      "currentName": "Maltheraden",
-      "nameChanged": false,
-      "skin": "custom:60e1abea-f81f-4a14-a04e-53a021e02df9",
-      "cape": "amethyst",
-      "serverIds": [
-        "planet:2970839",
-        "planet:3082525"
-      ]
-    },
-    {
-      "requestedName": "Not_Senpai",
-      "status": 200,
-      "found": true,
-      "uuid": "0870278c-abeb-4e7c-825c-a0bfa845704f",
-      "currentName": "Not_Senpai",
-      "nameChanged": false,
-      "skin": "custom:0870278c-abeb-4e7c-825c-a0bfa845704f",
-      "cape": "customcape:0870278c-abeb-4e7c-825c-a0bfa845704f",
-      "serverIds": [
-        "planet:2970997"
-      ]
-    },
-    {
-      "requestedName": "panther_",
-      "status": 200,
-      "found": true,
-      "uuid": "e0b54695-9502-4e01-a3cd-92ac046390a9",
-      "currentName": "panther_",
-      "nameChanged": false,
-      "skin": "custom:e0b54695-9502-4e01-a3cd-92ac046390a9",
-      "cape": "creator",
-      "serverIds": [
-        "planet:3006727"
-      ]
-    },
-    {
-      "requestedName": "Im_Just_a_Kid",
-      "status": 200,
-      "found": true,
-      "uuid": "6f8a8771-8d16-4e3e-9126-9d500b9f8562",
-      "currentName": "Im_Just_a_Kid",
-      "nameChanged": false,
-      "skin": "custom:6f8a8771-8d16-4e3e-9126-9d500b9f8562",
-      "cape": "candy-stripe",
-      "serverIds": [
-        "planet:3045865"
-      ]
-    },
-    {
-      "requestedName": "jouda",
-      "status": 200,
-      "found": true,
-      "uuid": "9dccfeb3-c324-4a2a-a7d4-479a09ce7a51",
-      "currentName": "jouda",
-      "nameChanged": false,
-      "skin": "custom:9dccfeb3-c324-4a2a-a7d4-479a09ce7a51",
-      "cape": "frost-trail",
-      "serverIds": [
-        "planet:3049016"
-      ]
-    },
-    {
-      "requestedName": "Pushroom",
-      "status": 200,
-      "found": true,
-      "uuid": "b9969b5b-920d-4f55-9d47-5aef5134db42",
-      "currentName": "Pushroom",
-      "nameChanged": false,
-      "skin": "custom:b9969b5b-920d-4f55-9d47-5aef5134db42",
-      "cape": "customcape:b9969b5b-920d-4f55-9d47-5aef5134db42",
-      "serverIds": [
-        "planet:3075775"
-      ]
-    },
-    {
-      "requestedName": "Rickard",
-      "status": 200,
-      "found": true,
-      "uuid": "223993b4-cb2b-4f65-88a7-20a811723302",
-      "currentName": "Rickard",
-      "nameChanged": false,
-      "skin": "custom:223993b4-cb2b-4f65-88a7-20a811723302",
-      "cape": "customcape:223993b4-cb2b-4f65-88a7-20a811723302",
-      "serverIds": [
-        "planet:3082909"
-      ]
-    },
-    {
-      "requestedName": "xotic_ontha",
-      "status": 200,
-      "found": true,
-      "uuid": "967c3977-0b8e-4921-8ed2-550d9f331bb7",
-      "currentName": "xotic_ontha",
-      "nameChanged": false,
-      "skin": "glory",
-      "cape": "crimson-voyager",
-      "serverIds": [
-        "planet:3104709"
-      ]
-    },
-    {
-      "requestedName": "Flame_123",
-      "status": 200,
-      "found": true,
-      "uuid": "bfee2d7e-90d3-4ff9-b294-f4914eb57495",
-      "currentName": "Flame_123",
-      "nameChanged": false,
-      "skin": "custom:bfee2d7e-90d3-4ff9-b294-f4914eb57495",
-      "cape": "customcape:bfee2d7e-90d3-4ff9-b294-f4914eb57495",
-      "serverIds": [
-        "planet:3106148"
-      ]
-    },
-    {
-      "requestedName": "et.",
-      "status": 200,
-      "found": true,
-      "uuid": "a363986b-ee4f-4e6c-8bd7-fed8825c9f2a",
-      "currentName": "et.",
-      "nameChanged": false,
-      "skin": "custom:a363986b-ee4f-4e6c-8bd7-fed8825c9f2a",
-      "cape": "customcape:a363986b-ee4f-4e6c-8bd7-fed8825c9f2a",
-      "serverIds": [
-        "planet:3114160",
-        "planet:3122219"
-      ]
-    },
-    {
-      "requestedName": "Wind307",
-      "status": 200,
-      "found": true,
-      "uuid": "7ac0c705-77d4-4188-b4e1-630ecaa4fe6f",
-      "currentName": "Wind307",
-      "nameChanged": false,
-      "skin": "custom:7ac0c705-77d4-4188-b4e1-630ecaa4fe6f",
-      "cape": "none",
-      "serverIds": [
-        "planet:3121680"
-      ]
-    },
-    {
-      "requestedName": "MidelBot",
-      "status": 200,
-      "found": true,
-      "uuid": "c3feaa74-8a3b-486b-ae60-965053a2c16a",
-      "currentName": "MidelBot",
-      "nameChanged": false,
-      "skin": "custom:c3feaa74-8a3b-486b-ae60-965053a2c16a",
-      "cape": "customcape:c3feaa74-8a3b-486b-ae60-965053a2c16a",
-      "serverIds": [
-        "planet:3122208",
-        "planet:3125904"
-      ]
+  "response": {
+    "status": 200,
+    "ok": true,
+    "contentType": "application/json; charset=utf-8",
+    "data": {
+      "kind": "object",
+      "keys": [
+        "topDaily",
+        "topWeekly",
+        "topLifetime"
+      ],
+      "fields": {
+        "topDaily": {
+          "kind": "array",
+          "count": 15,
+          "sample": [
+            {
+              "kind": "object",
+              "keys": [
+                "username",
+                "value",
+                "skin",
+                "kills",
+                "deaths"
+              ],
+              "fields": {
+                "username": "adamprop",
+                "value": 680,
+                "skin": "custom:25907d0b-fd39-40cc-b45b-b7aaa6c21fd2",
+                "kills": 648,
+                "deaths": 142
+              }
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "username",
+                "value",
+                "skin",
+                "kills",
+                "deaths"
+              ],
+              "fields": {
+                "username": "Real_Red_legend",
+                "value": 526,
+                "skin": "glory",
+                "kills": 526,
+                "deaths": 52
+              }
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "username",
+                "value",
+                "skin",
+                "kills",
+                "deaths"
+              ],
+              "fields": {
+                "username": "_M4SteR_",
+                "value": 487,
+                "skin": "galactus",
+                "kills": 487,
+                "deaths": 82
+              }
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "username",
+                "value",
+                "skin",
+                "kills",
+                "deaths"
+              ],
+              "fields": {
+                "username": "sigma__tobiaszgaming",
+                "value": 357,
+                "skin": "apex",
+                "kills": 357,
+                "deaths": 40
+              }
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "username",
+                "value",
+                "skin",
+                "kills",
+                "deaths"
+              ],
+              "fields": {
+                "username": "REDbutterfly",
+                "value": 300,
+                "skin": "adventure",
+                "kills": 300,
+                "deaths": 53
+              }
+            }
+          ]
+        },
+        "topWeekly": {
+          "kind": "array",
+          "count": 15,
+          "sample": [
+            {
+              "kind": "object",
+              "keys": [
+                "username",
+                "value",
+                "skin",
+                "kills",
+                "deaths"
+              ],
+              "fields": {
+                "username": "_M4SteR_",
+                "value": 5614,
+                "skin": "galactus",
+                "kills": 5614,
+                "deaths": 609
+              }
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "username",
+                "value",
+                "skin",
+                "kills",
+                "deaths"
+              ],
+              "fields": {
+                "username": "Real_Red_legend",
+                "value": 3424,
+                "skin": "glory",
+                "kills": 3424,
+                "deaths": 377
+              }
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "username",
+                "value",
+                "skin",
+                "kills",
+                "deaths"
+              ],
+              "fields": {
+                "username": "adamprop",
+                "value": 2472,
+                "skin": "custom:25907d0b-fd39-40cc-b45b-b7aaa6c21fd2",
+                "kills": 2472,
+                "deaths": 514
+              }
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "username",
+                "value",
+                "skin",
+                "kills",
+                "deaths"
+              ],
+              "fields": {
+                "username": "_Noraa_",
+                "value": 2396,
+                "skin": "apex",
+                "kills": 2395,
+                "deaths": 269
+              }
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "username",
+                "value",
+                "skin",
+                "kills",
+                "deaths"
+              ],
+              "fields": {
+                "username": "_ERA_",
+                "value": 1140,
+                "skin": "apex",
+                "kills": 1140,
+                "deaths": 479
+              }
+            }
+          ]
+        },
+        "topLifetime": {
+          "kind": "array",
+          "count": 15,
+          "sample": [
+            {
+              "kind": "object",
+              "keys": [
+                "username",
+                "value",
+                "skin",
+                "kills",
+                "deaths"
+              ],
+              "fields": {
+                "username": "SSundeeDoesDabs",
+                "value": 94700,
+                "skin": "duck",
+                "kills": 94700,
+                "deaths": 36551
+              }
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "username",
+                "value",
+                "skin",
+                "kills",
+                "deaths"
+              ],
+              "fields": {
+                "username": "Real_Red_legend",
+                "value": 76365,
+                "skin": "glory",
+                "kills": 76365,
+                "deaths": 14955
+              }
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "username",
+                "value",
+                "skin",
+                "kills",
+                "deaths"
+              ],
+              "fields": {
+                "username": "Zz_Cute_Girl_zZ",
+                "value": 58856,
+                "skin": "natalie",
+                "kills": 58856,
+                "deaths": 11872
+              }
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "username",
+                "value",
+                "skin",
+                "kills",
+                "deaths"
+              ],
+              "fields": {
+                "username": "_M4SteR_",
+                "value": 54562,
+                "skin": "galactus",
+                "kills": 54562,
+                "deaths": 12577
+              }
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "username",
+                "value",
+                "skin",
+                "kills",
+                "deaths"
+              ],
+              "fields": {
+                "username": "HungryAndroidVN",
+                "value": 51036,
+                "skin": "cody",
+                "kills": 51036,
+                "deaths": 20234
+              }
+            }
+          ]
+        }
+      }
     }
-  ]
+  }
 }
