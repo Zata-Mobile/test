@@ -1,37 +1,184 @@
-ZataBug↓
-HTTP 200
-対象: ZataBug
-found: true
---- 取得できた項目 ---
-response.player.profile.username = ZataBug
-response.player.profile.skin = endoskeleton
-response.player.profile.cape = skulk
-response.player.creator.username = ZataBug
---- 見つからなかった項目 ---
-color
-hat
-glasses
-scarf
-pet
-emotes
-aura
-trail
+{
+  "test": "Miniblox public API diagnostic",
+  "checkedAt": "2026-12-23T09:08:55.558Z",
+  "credentialsSent": false,
+  "serverList": {
+    "status": 200,
+    "ok": true,
+    "responseKeys": [
+      "servers",
+      "modeTrending",
+      "modePlays"
+    ],
+    "serverCount": 114,
+    "serverEntryKeys": [
+      "alwaysStayOn",
+      "category",
+      "creatorTier",
+      "dormant",
+      "followers",
+      "gameMode",
+      "genres",
+      "hasMods",
+      "id",
+      "inviteCode",
+      "isNew",
+      "maxPlayers",
+      "modeKey",
+      "ownerRank",
+      "ownerUsername",
+      "planetId",
+      "playerCount",
+      "plays",
+      "popularityRank",
+      "retentionRank",
+      "risingRank",
+      "scriptingEnabled",
+      "splashArtUrl",
+      "timeAllocated",
+      "worldName",
+      "worldType"
+    ],
+    "error": null
+  },
+  "profiles": [
+    {
+      "requestedName": "ZataBug",
+      "status": 200,
+      "found": true,
+      "playerKeys": [
+        "duels_bridge",
+        "eggwars2",
+        "eggwars4",
+        "kitpvp",
+        "oitq",
+        "pvp",
+        "skywars",
+        "spleef",
+        "blockhunt",
+        "playtime",
+        "profile",
+        "badges",
+        "creator"
+      ],
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "uuid": "da883673-5046-49b5-b8e5-b2bf1e6399f5",
+      "canonicalName": "ZataBug",
+      "cosmetics": {
+        "skin": {
+          "present": true,
+          "value": "endoskeleton"
+        },
+        "cape": {
+          "present": true,
+          "value": "skulk"
+        },
+        "hat": {
+          "present": false,
+          "value": null
+        },
+        "glasses": {
+          "present": false,
+          "value": null
+        },
+        "scarf": {
+          "present": false,
+          "value": null
+        },
+        "aura": {
+          "present": false,
+          "value": null
+        },
+        "trail": {
+          "present": false,
+          "value": null
+        }
+      }
+    },
+    {
+      "requestedName": "remlin",
+      "status": 200,
+      "found": true,
+      "playerKeys": [
+        "duels_bridge",
+        "eggwars",
+        "eggwars2",
+        "eggwars3",
+        "eggwars4",
+        "kitpvp",
+        "oitq",
+        "pvp",
+        "skywars",
+        "blockhunt",
+        "spleef",
+        "blitzbuild",
+        "playtime",
+        "profile",
+        "badges",
+        "creator"
+      ],
+      "profileKeys": [
+        "username",
+        "uuid",
+        "skin",
+        "rank",
+        "level",
+        "total_xp",
+        "total_xp_to_next_level",
+        "needed_xp_to_next_level",
+        "cape",
+        "memberSince",
+        "topCreator"
+      ],
+      "uuid": "22cf6f26-f76f-4ead-8263-4d547b17af84",
+      "canonicalName": "remlin",
+      "cosmetics": {
+        "skin": {
+          "present": true,
+          "value": "remlin"
+        },
+        "cape": {
+          "present": true,
+          "value": "diamond-sword"
+        },
+        "hat": {
+          "present": false,
+          "value": null
+        },
+        "glasses": {
+          "present": false,
+          "value": null
+        },
+        "scarf": {
+          "present": false,
+          "value": null
+        },
+        "aura": {
+          "present": false,
+          "value": null
+        },
+        "trail": {
+          "present": false,
+          "value": null
+        }
+      }
+    }
+  ]
+}
 
-remlin↓
-HTTP 200
-対象: remlin
-found: true
---- 取得できた項目 ---
-response.player.profile.username = remlin
-response.player.profile.skin = remlin
-response.player.profile.cape = diamond-sword
-response.player.creator.username = remlin
---- 見つからなかった項目 ---
-color
-hat
-glasses
-scarf
-pet
-emotes
-aura
-trail
+
+
+
+
