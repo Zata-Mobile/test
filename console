@@ -1,297 +1,2638 @@
 {
-  "test": "Miniblox public leaderboard probe",
-  "checkedAt": "2026-12-23T11:30:11.918Z",
+  "test": "Miniblox public leaderboard multi-mode discovery",
+  "checkedAt": "2026-12-23T11:37:33.042Z",
   "credentialsSent": false,
-  "request": {
-    "source": "kitpvp",
-    "type": "kills"
+  "stoppedByRateLimit": false,
+  "summary": {
+    "requestedBoards": 17,
+    "checkedBoards": 17,
+    "successfulBoards": 17,
+    "boardsWithEntries": 14,
+    "totalRows": 480,
+    "uniquePlayers": 317
   },
-  "response": {
-    "status": 200,
-    "ok": true,
-    "contentType": "application/json; charset=utf-8",
-    "data": {
-      "kind": "object",
-      "keys": [
-        "topDaily",
-        "topWeekly",
-        "topLifetime"
-      ],
-      "fields": {
-        "topDaily": {
-          "kind": "array",
-          "count": 15,
-          "sample": [
-            {
-              "kind": "object",
-              "keys": [
-                "username",
-                "value",
-                "skin",
-                "kills",
-                "deaths"
-              ],
-              "fields": {
-                "username": "adamprop",
-                "value": 680,
-                "skin": "custom:25907d0b-fd39-40cc-b45b-b7aaa6c21fd2",
-                "kills": 648,
-                "deaths": 142
-              }
-            },
-            {
-              "kind": "object",
-              "keys": [
-                "username",
-                "value",
-                "skin",
-                "kills",
-                "deaths"
-              ],
-              "fields": {
-                "username": "Real_Red_legend",
-                "value": 526,
-                "skin": "glory",
-                "kills": 526,
-                "deaths": 52
-              }
-            },
-            {
-              "kind": "object",
-              "keys": [
-                "username",
-                "value",
-                "skin",
-                "kills",
-                "deaths"
-              ],
-              "fields": {
-                "username": "_M4SteR_",
-                "value": 487,
-                "skin": "galactus",
-                "kills": 487,
-                "deaths": 82
-              }
-            },
-            {
-              "kind": "object",
-              "keys": [
-                "username",
-                "value",
-                "skin",
-                "kills",
-                "deaths"
-              ],
-              "fields": {
-                "username": "sigma__tobiaszgaming",
-                "value": 357,
-                "skin": "apex",
-                "kills": 357,
-                "deaths": 40
-              }
-            },
-            {
-              "kind": "object",
-              "keys": [
-                "username",
-                "value",
-                "skin",
-                "kills",
-                "deaths"
-              ],
-              "fields": {
-                "username": "REDbutterfly",
-                "value": 300,
-                "skin": "adventure",
-                "kills": 300,
-                "deaths": 53
-              }
-            }
-          ]
-        },
-        "topWeekly": {
-          "kind": "array",
-          "count": 15,
-          "sample": [
-            {
-              "kind": "object",
-              "keys": [
-                "username",
-                "value",
-                "skin",
-                "kills",
-                "deaths"
-              ],
-              "fields": {
-                "username": "_M4SteR_",
-                "value": 5614,
-                "skin": "galactus",
-                "kills": 5614,
-                "deaths": 609
-              }
-            },
-            {
-              "kind": "object",
-              "keys": [
-                "username",
-                "value",
-                "skin",
-                "kills",
-                "deaths"
-              ],
-              "fields": {
-                "username": "Real_Red_legend",
-                "value": 3424,
-                "skin": "glory",
-                "kills": 3424,
-                "deaths": 377
-              }
-            },
-            {
-              "kind": "object",
-              "keys": [
-                "username",
-                "value",
-                "skin",
-                "kills",
-                "deaths"
-              ],
-              "fields": {
-                "username": "adamprop",
-                "value": 2472,
-                "skin": "custom:25907d0b-fd39-40cc-b45b-b7aaa6c21fd2",
-                "kills": 2472,
-                "deaths": 514
-              }
-            },
-            {
-              "kind": "object",
-              "keys": [
-                "username",
-                "value",
-                "skin",
-                "kills",
-                "deaths"
-              ],
-              "fields": {
-                "username": "_Noraa_",
-                "value": 2396,
-                "skin": "apex",
-                "kills": 2395,
-                "deaths": 269
-              }
-            },
-            {
-              "kind": "object",
-              "keys": [
-                "username",
-                "value",
-                "skin",
-                "kills",
-                "deaths"
-              ],
-              "fields": {
-                "username": "_ERA_",
-                "value": 1140,
-                "skin": "apex",
-                "kills": 1140,
-                "deaths": 479
-              }
-            }
-          ]
-        },
-        "topLifetime": {
-          "kind": "array",
-          "count": 15,
-          "sample": [
-            {
-              "kind": "object",
-              "keys": [
-                "username",
-                "value",
-                "skin",
-                "kills",
-                "deaths"
-              ],
-              "fields": {
-                "username": "SSundeeDoesDabs",
-                "value": 94700,
-                "skin": "duck",
-                "kills": 94700,
-                "deaths": 36551
-              }
-            },
-            {
-              "kind": "object",
-              "keys": [
-                "username",
-                "value",
-                "skin",
-                "kills",
-                "deaths"
-              ],
-              "fields": {
-                "username": "Real_Red_legend",
-                "value": 76365,
-                "skin": "glory",
-                "kills": 76365,
-                "deaths": 14955
-              }
-            },
-            {
-              "kind": "object",
-              "keys": [
-                "username",
-                "value",
-                "skin",
-                "kills",
-                "deaths"
-              ],
-              "fields": {
-                "username": "Zz_Cute_Girl_zZ",
-                "value": 58856,
-                "skin": "natalie",
-                "kills": 58856,
-                "deaths": 11872
-              }
-            },
-            {
-              "kind": "object",
-              "keys": [
-                "username",
-                "value",
-                "skin",
-                "kills",
-                "deaths"
-              ],
-              "fields": {
-                "username": "_M4SteR_",
-                "value": 54562,
-                "skin": "galactus",
-                "kills": 54562,
-                "deaths": 12577
-              }
-            },
-            {
-              "kind": "object",
-              "keys": [
-                "username",
-                "value",
-                "skin",
-                "kills",
-                "deaths"
-              ],
-              "fields": {
-                "username": "HungryAndroidVN",
-                "value": 51036,
-                "skin": "cody",
-                "kills": 51036,
-                "deaths": 20234
-              }
-            }
-          ]
-        }
-      }
+  "boards": [
+    {
+      "source": "pvp",
+      "type": "kills",
+      "status": 200,
+      "ok": true,
+      "counts": {
+        "topDaily": 15,
+        "topWeekly": 15,
+        "topLifetime": 15
+      },
+      "totalRows": 45,
+      "uniquePlayers": 40,
+      "error": null
+    },
+    {
+      "source": "kitpvp",
+      "type": "kills",
+      "status": 200,
+      "ok": true,
+      "counts": {
+        "topDaily": 15,
+        "topWeekly": 15,
+        "topLifetime": 15
+      },
+      "totalRows": 45,
+      "uniquePlayers": 34,
+      "error": null
+    },
+    {
+      "source": "oitq",
+      "type": "kills",
+      "status": 200,
+      "ok": true,
+      "counts": {
+        "topDaily": 0,
+        "topWeekly": 15,
+        "topLifetime": 15
+      },
+      "totalRows": 30,
+      "uniquePlayers": 30,
+      "error": null
+    },
+    {
+      "source": "eggwars",
+      "type": "wins",
+      "status": 200,
+      "ok": true,
+      "counts": {
+        "topDaily": 0,
+        "topWeekly": 0,
+        "topLifetime": 15
+      },
+      "totalRows": 15,
+      "uniquePlayers": 15,
+      "error": null
+    },
+    {
+      "source": "eggwars2",
+      "type": "wins",
+      "status": 200,
+      "ok": true,
+      "counts": {
+        "topDaily": 0,
+        "topWeekly": 0,
+        "topLifetime": 15
+      },
+      "totalRows": 15,
+      "uniquePlayers": 15,
+      "error": null
+    },
+    {
+      "source": "eggwars3",
+      "type": "wins",
+      "status": 200,
+      "ok": true,
+      "counts": {
+        "topDaily": 0,
+        "topWeekly": 0,
+        "topLifetime": 15
+      },
+      "totalRows": 15,
+      "uniquePlayers": 15,
+      "error": null
+    },
+    {
+      "source": "eggwars4",
+      "type": "wins",
+      "status": 200,
+      "ok": true,
+      "counts": {
+        "topDaily": 15,
+        "topWeekly": 15,
+        "topLifetime": 15
+      },
+      "totalRows": 45,
+      "uniquePlayers": 39,
+      "error": null
+    },
+    {
+      "source": "parkour",
+      "type": "time",
+      "status": 200,
+      "ok": true,
+      "counts": {
+        "topDaily": 0,
+        "topWeekly": 0,
+        "topLifetime": 0
+      },
+      "totalRows": 0,
+      "uniquePlayers": 0,
+      "error": null
+    },
+    {
+      "source": "spleef",
+      "type": "wins",
+      "status": 200,
+      "ok": true,
+      "counts": {
+        "topDaily": 15,
+        "topWeekly": 15,
+        "topLifetime": 15
+      },
+      "totalRows": 45,
+      "uniquePlayers": 38,
+      "error": null
+    },
+    {
+      "source": "duels_normal",
+      "type": "wins",
+      "status": 200,
+      "ok": true,
+      "counts": {
+        "topDaily": 0,
+        "topWeekly": 0,
+        "topLifetime": 15
+      },
+      "totalRows": 15,
+      "uniquePlayers": 15,
+      "error": null
+    },
+    {
+      "source": "duels_bow",
+      "type": "wins",
+      "status": 200,
+      "ok": true,
+      "counts": {
+        "topDaily": 0,
+        "topWeekly": 0,
+        "topLifetime": 0
+      },
+      "totalRows": 0,
+      "uniquePlayers": 0,
+      "error": null
+    },
+    {
+      "source": "duels_bridge",
+      "type": "wins",
+      "status": 200,
+      "ok": true,
+      "counts": {
+        "topDaily": 15,
+        "topWeekly": 15,
+        "topLifetime": 15
+      },
+      "totalRows": 45,
+      "uniquePlayers": 40,
+      "error": null
+    },
+    {
+      "source": "sandbox",
+      "type": "time",
+      "status": 200,
+      "ok": true,
+      "counts": {
+        "topDaily": 0,
+        "topWeekly": 0,
+        "topLifetime": 0
+      },
+      "totalRows": 0,
+      "uniquePlayers": 0,
+      "error": null
+    },
+    {
+      "source": "skywars",
+      "type": "wins",
+      "status": 200,
+      "ok": true,
+      "counts": {
+        "topDaily": 15,
+        "topWeekly": 15,
+        "topLifetime": 15
+      },
+      "totalRows": 45,
+      "uniquePlayers": 34,
+      "error": null
+    },
+    {
+      "source": "blockhunt",
+      "type": "wins",
+      "status": 200,
+      "ok": true,
+      "counts": {
+        "topDaily": 15,
+        "topWeekly": 15,
+        "topLifetime": 15
+      },
+      "totalRows": 45,
+      "uniquePlayers": 34,
+      "error": null
+    },
+    {
+      "source": "murder",
+      "type": "wins",
+      "status": 200,
+      "ok": true,
+      "counts": {
+        "topDaily": 0,
+        "topWeekly": 15,
+        "topLifetime": 15
+      },
+      "totalRows": 30,
+      "uniquePlayers": 20,
+      "error": null
+    },
+    {
+      "source": "blitzbuild",
+      "type": "wins",
+      "status": 200,
+      "ok": true,
+      "counts": {
+        "topDaily": 15,
+        "topWeekly": 15,
+        "topLifetime": 15
+      },
+      "totalRows": 45,
+      "uniquePlayers": 40,
+      "error": null
     }
-  }
+  ],
+  "players": [
+    {
+      "username": "menahse",
+      "skin": "glory",
+      "sources": [
+        "pvp/kills/topDaily",
+        "pvp/kills/topWeekly",
+        "oitq/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "galaxxyxx",
+      "skin": "finn",
+      "sources": [
+        "pvp/kills/topDaily",
+        "pvp/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "aarondorante1",
+      "skin": "endoskeleton",
+      "sources": [
+        "pvp/kills/topDaily",
+        "pvp/kills/topWeekly",
+        "duels_bridge/wins/topDaily",
+        "duels_bridge/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "JuicySausage.n1od",
+      "skin": "vindicate",
+      "sources": [
+        "pvp/kills/topDaily",
+        "pvp/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "ClomPierce",
+      "skin": "alice",
+      "sources": [
+        "pvp/kills/topDaily"
+      ]
+    },
+    {
+      "username": "VeXxrep",
+      "skin": "cocoa-kid",
+      "sources": [
+        "pvp/kills/topDaily",
+        "pvp/kills/topLifetime",
+        "oitq/kills/topLifetime",
+        "eggwars3/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "____W_____",
+      "skin": "vain",
+      "sources": [
+        "pvp/kills/topDaily"
+      ]
+    },
+    {
+      "username": "Mininghere150",
+      "skin": "zane",
+      "sources": [
+        "pvp/kills/topDaily",
+        "skywars/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "Xx_Do_Or_Die_xX",
+      "skin": "alice",
+      "sources": [
+        "pvp/kills/topDaily"
+      ]
+    },
+    {
+      "username": "REDbutterfly",
+      "skin": "adventure",
+      "sources": [
+        "pvp/kills/topDaily",
+        "kitpvp/kills/topDaily",
+        "kitpvp/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "lmccracken7",
+      "skin": "chris",
+      "sources": [
+        "pvp/kills/topDaily"
+      ]
+    },
+    {
+      "username": "LovelyFury.nGEL",
+      "skin": "corrupted",
+      "sources": [
+        "pvp/kills/topDaily",
+        "kitpvp/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "tigersher87",
+      "skin": "deadpool",
+      "sources": [
+        "pvp/kills/topDaily"
+      ]
+    },
+    {
+      "username": "ThatOneSweat_Sword",
+      "skin": "glory",
+      "sources": [
+        "pvp/kills/topDaily"
+      ]
+    },
+    {
+      "username": "shosinnsha",
+      "skin": "finn",
+      "sources": [
+        "pvp/kills/topDaily",
+        "oitq/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "_ERA_",
+      "skin": "apex",
+      "sources": [
+        "pvp/kills/topWeekly",
+        "kitpvp/kills/topDaily",
+        "kitpvp/kills/topWeekly",
+        "murder/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "O_odjcccyaaa",
+      "skin": "ariel",
+      "sources": [
+        "pvp/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "gameon",
+      "skin": "custom:80e52399-2a4f-4dad-86cc-8cc18ae9d943",
+      "sources": [
+        "pvp/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "steliz1",
+      "skin": "endoskeleton",
+      "sources": [
+        "pvp/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "CJfire",
+      "skin": "deadpool",
+      "sources": [
+        "pvp/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "ItzPhongNguyen",
+      "skin": "sushi",
+      "sources": [
+        "pvp/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "DEATH_DEATH",
+      "skin": "endoskeleton",
+      "sources": [
+        "pvp/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "Xx_Itz_Mihran_BD_xX",
+      "skin": "tester",
+      "sources": [
+        "pvp/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "Camil_Pro",
+      "skin": "finn",
+      "sources": [
+        "pvp/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "WindVoodoo.VV2T",
+      "skin": "bob",
+      "sources": [
+        "pvp/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "Zevik",
+      "skin": "finn",
+      "sources": [
+        "pvp/kills/topWeekly",
+        "eggwars4/wins/topDaily"
+      ]
+    },
+    {
+      "username": "Charming_Medusa_OwO",
+      "skin": "natalie",
+      "sources": [
+        "pvp/kills/topLifetime",
+        "duels_bridge/wins/topLifetime",
+        "skywars/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Operation",
+      "skin": "nova",
+      "sources": [
+        "pvp/kills/topLifetime",
+        "oitq/kills/topLifetime",
+        "skywars/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Pushroom",
+      "skin": "custom:b9969b5b-920d-4f55-9d47-5aef5134db42",
+      "sources": [
+        "pvp/kills/topLifetime",
+        "spleef/wins/topWeekly",
+        "spleef/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "RIP_you_all_gg",
+      "skin": "glory",
+      "sources": [
+        "pvp/kills/topLifetime",
+        "eggwars2/wins/topLifetime",
+        "duels_bridge/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Its_Starooo",
+      "skin": "custom:1a5117b7-ce6f-4887-8f7d-b999f7366c61",
+      "sources": [
+        "pvp/kills/topLifetime",
+        "oitq/kills/topLifetime"
+      ]
+    },
+    {
+      "username": "VDem0n",
+      "skin": "remlin",
+      "sources": [
+        "pvp/kills/topLifetime",
+        "oitq/kills/topLifetime",
+        "blitzbuild/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "AKT_Poseidon",
+      "skin": "bob",
+      "sources": [
+        "pvp/kills/topLifetime"
+      ]
+    },
+    {
+      "username": "Fauli",
+      "skin": "vain",
+      "sources": [
+        "pvp/kills/topLifetime"
+      ]
+    },
+    {
+      "username": "et.",
+      "skin": "custom:a363986b-ee4f-4e6c-8bd7-fed8825c9f2a",
+      "sources": [
+        "pvp/kills/topLifetime",
+        "oitq/kills/topLifetime",
+        "eggwars2/wins/topLifetime",
+        "eggwars3/wins/topLifetime",
+        "eggwars4/wins/topLifetime",
+        "spleef/wins/topLifetime",
+        "duels_bridge/wins/topLifetime",
+        "murder/wins/topWeekly",
+        "blitzbuild/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "TheKingXD",
+      "skin": "aether",
+      "sources": [
+        "pvp/kills/topLifetime"
+      ]
+    },
+    {
+      "username": "ssilver",
+      "skin": "apex",
+      "sources": [
+        "pvp/kills/topLifetime"
+      ]
+    },
+    {
+      "username": "ShadowHunter_12",
+      "skin": "galactus",
+      "sources": [
+        "pvp/kills/topLifetime"
+      ]
+    },
+    {
+      "username": "Tren",
+      "skin": "vain",
+      "sources": [
+        "pvp/kills/topLifetime"
+      ]
+    },
+    {
+      "username": "Gobw",
+      "skin": "adventure",
+      "sources": [
+        "pvp/kills/topLifetime"
+      ]
+    },
+    {
+      "username": "adamprop",
+      "skin": "custom:25907d0b-fd39-40cc-b45b-b7aaa6c21fd2",
+      "sources": [
+        "kitpvp/kills/topDaily",
+        "kitpvp/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "Real_Red_legend",
+      "skin": "glory",
+      "sources": [
+        "kitpvp/kills/topDaily",
+        "kitpvp/kills/topWeekly",
+        "kitpvp/kills/topLifetime"
+      ]
+    },
+    {
+      "username": "_M4SteR_",
+      "skin": "galactus",
+      "sources": [
+        "kitpvp/kills/topDaily",
+        "kitpvp/kills/topWeekly",
+        "kitpvp/kills/topLifetime",
+        "oitq/kills/topLifetime",
+        "spleef/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "sigma__tobiaszgaming",
+      "skin": "apex",
+      "sources": [
+        "kitpvp/kills/topDaily"
+      ]
+    },
+    {
+      "username": "SillySeagull.V486",
+      "skin": "georgenotfound",
+      "sources": [
+        "kitpvp/kills/topDaily",
+        "kitpvp/kills/topWeekly",
+        "blockhunt/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "_xiaxia_",
+      "skin": "hunter",
+      "sources": [
+        "kitpvp/kills/topDaily",
+        "kitpvp/kills/topLifetime"
+      ]
+    },
+    {
+      "username": "MathiasLozano34_2",
+      "skin": "corrupted",
+      "sources": [
+        "kitpvp/kills/topDaily",
+        "kitpvp/kills/topWeekly",
+        "oitq/kills/topWeekly",
+        "duels_bridge/wins/topDaily",
+        "blitzbuild/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "ITS_Omar_legend_",
+      "skin": "zane",
+      "sources": [
+        "kitpvp/kills/topDaily"
+      ]
+    },
+    {
+      "username": "mafia_polska_xd",
+      "skin": "cody",
+      "sources": [
+        "kitpvp/kills/topDaily"
+      ]
+    },
+    {
+      "username": "Zz_Cute_Girl_zZ",
+      "skin": "natalie",
+      "sources": [
+        "kitpvp/kills/topDaily",
+        "kitpvp/kills/topLifetime"
+      ]
+    },
+    {
+      "username": "ThunderWizard.1zqB",
+      "skin": "galactus",
+      "sources": [
+        "kitpvp/kills/topDaily"
+      ]
+    },
+    {
+      "username": "StenixPvP",
+      "skin": "glory",
+      "sources": [
+        "kitpvp/kills/topDaily"
+      ]
+    },
+    {
+      "username": "XruralX",
+      "skin": "cody",
+      "sources": [
+        "kitpvp/kills/topDaily"
+      ]
+    },
+    {
+      "username": "_Noraa_",
+      "skin": "apex",
+      "sources": [
+        "kitpvp/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "Itz_ZynoX",
+      "skin": "apex",
+      "sources": [
+        "kitpvp/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "FrosteeyMC",
+      "skin": "techno",
+      "sources": [
+        "kitpvp/kills/topWeekly",
+        "duels_bridge/wins/topWeekly",
+        "murder/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "_Nik_52_42_67_win",
+      "skin": "hunter",
+      "sources": [
+        "kitpvp/kills/topWeekly",
+        "skywars/wins/topDaily",
+        "skywars/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "FedericoRiquelme",
+      "skin": "corrupted",
+      "sources": [
+        "kitpvp/kills/topWeekly",
+        "eggwars4/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "ItzVoidMaster_",
+      "skin": "apex",
+      "sources": [
+        "kitpvp/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "sirota2121",
+      "skin": "glory",
+      "sources": [
+        "kitpvp/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "SSundeeDoesDabs",
+      "skin": "duck",
+      "sources": [
+        "kitpvp/kills/topLifetime"
+      ]
+    },
+    {
+      "username": "HungryAndroidVN",
+      "skin": "cody",
+      "sources": [
+        "kitpvp/kills/topLifetime"
+      ]
+    },
+    {
+      "username": "Marcelo206",
+      "skin": "vain",
+      "sources": [
+        "kitpvp/kills/topLifetime"
+      ]
+    },
+    {
+      "username": "Hange_z",
+      "skin": "hutao",
+      "sources": [
+        "kitpvp/kills/topLifetime"
+      ]
+    },
+    {
+      "username": "Vengeful",
+      "skin": "glory",
+      "sources": [
+        "kitpvp/kills/topLifetime",
+        "oitq/kills/topLifetime"
+      ]
+    },
+    {
+      "username": "ItzWolf",
+      "skin": "tester",
+      "sources": [
+        "kitpvp/kills/topLifetime"
+      ]
+    },
+    {
+      "username": "xZx_Technoblade_xZx",
+      "skin": "techno",
+      "sources": [
+        "kitpvp/kills/topLifetime"
+      ]
+    },
+    {
+      "username": "senpai_spider_20149",
+      "skin": "aether",
+      "sources": [
+        "kitpvp/kills/topLifetime"
+      ]
+    },
+    {
+      "username": "Matt017",
+      "skin": "glory",
+      "sources": [
+        "kitpvp/kills/topLifetime"
+      ]
+    },
+    {
+      "username": "Selene_MOONGODDESS",
+      "skin": "ember",
+      "sources": [
+        "kitpvp/kills/topLifetime"
+      ]
+    },
+    {
+      "username": "XX_Zynx_XX",
+      "skin": "glory",
+      "sources": [
+        "kitpvp/kills/topLifetime"
+      ]
+    },
+    {
+      "username": "_H4CK3R_",
+      "skin": "apex",
+      "sources": [
+        "oitq/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "Umbreon",
+      "skin": "apex",
+      "sources": [
+        "oitq/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "SilentCheese.GraL",
+      "skin": "galactus",
+      "sources": [
+        "oitq/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "Enity",
+      "skin": "zane",
+      "sources": [
+        "oitq/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "Sharkflex",
+      "skin": "chris",
+      "sources": [
+        "oitq/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "SunnyKing.o0Cy",
+      "skin": "alice",
+      "sources": [
+        "oitq/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "_xtrala_",
+      "skin": "vindicate",
+      "sources": [
+        "oitq/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "Advce",
+      "skin": "galactus",
+      "sources": [
+        "oitq/kills/topWeekly",
+        "blitzbuild/wins/topDaily"
+      ]
+    },
+    {
+      "username": "MUIZZZZZZZZZ",
+      "skin": "jake",
+      "sources": [
+        "oitq/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "THEMESSYYOLDER",
+      "skin": "galactus",
+      "sources": [
+        "oitq/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "Flamefrags342",
+      "skin": "corrupted",
+      "sources": [
+        "oitq/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "LinkyxD",
+      "skin": "galactus",
+      "sources": [
+        "oitq/kills/topWeekly"
+      ]
+    },
+    {
+      "username": "Qyan",
+      "skin": "bob",
+      "sources": [
+        "oitq/kills/topLifetime"
+      ]
+    },
+    {
+      "username": "SharpWarrior.hE9o",
+      "skin": "remlin",
+      "sources": [
+        "oitq/kills/topLifetime",
+        "blitzbuild/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "TooNice",
+      "skin": "heather",
+      "sources": [
+        "oitq/kills/topLifetime"
+      ]
+    },
+    {
+      "username": "ItzKarasu",
+      "skin": "tester",
+      "sources": [
+        "oitq/kills/topLifetime",
+        "eggwars3/wins/topLifetime",
+        "duels_normal/wins/topLifetime",
+        "skywars/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "SkyApex",
+      "skin": "glory",
+      "sources": [
+        "oitq/kills/topLifetime",
+        "skywars/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Wemmbumc",
+      "skin": "custom:473ed053-3397-4308-8e74-8d557598fa77",
+      "sources": [
+        "oitq/kills/topLifetime",
+        "eggwars3/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "capooooo",
+      "skin": "tester",
+      "sources": [
+        "oitq/kills/topLifetime",
+        "eggwars4/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Daddy_calling",
+      "skin": "custom:99857b1d-350b-4cf2-910c-b366f93a515b",
+      "sources": [
+        "oitq/kills/topLifetime",
+        "eggwars2/wins/topLifetime",
+        "eggwars3/wins/topLifetime",
+        "eggwars4/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "itx_Annamino",
+      "skin": "natalie",
+      "sources": [
+        "eggwars/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Davrikz",
+      "skin": "hunter",
+      "sources": [
+        "eggwars/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Vector",
+      "skin": "sushi",
+      "sources": [
+        "eggwars/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "King_ehan",
+      "skin": "remlin",
+      "sources": [
+        "eggwars/wins/topLifetime",
+        "eggwars2/wins/topLifetime",
+        "duels_normal/wins/topLifetime",
+        "duels_bridge/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "RoyalElite_",
+      "skin": "aurora",
+      "sources": [
+        "eggwars/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "JohanLibert",
+      "skin": "remlin",
+      "sources": [
+        "eggwars/wins/topLifetime",
+        "duels_normal/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "__Atyuttamakridaka__",
+      "skin": "custom:3868aa23-13a1-46d2-b295-734e40101d02",
+      "sources": [
+        "eggwars/wins/topLifetime",
+        "eggwars4/wins/topLifetime",
+        "duels_normal/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "MESSIKINGJR",
+      "skin": "bob",
+      "sources": [
+        "eggwars/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "_Technoblade_",
+      "skin": "techno",
+      "sources": [
+        "eggwars/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "BlueFlame606143",
+      "skin": "techno",
+      "sources": [
+        "eggwars/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Ethan_Reyes_King",
+      "skin": "techno",
+      "sources": [
+        "eggwars/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "JohnGamer5109",
+      "skin": "custom:e8b892d8-4be8-4ad0-82b3-8c889516c35a",
+      "sources": [
+        "eggwars/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "daner",
+      "skin": "alice",
+      "sources": [
+        "eggwars/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "naruto____",
+      "skin": "bob",
+      "sources": [
+        "eggwars/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Lzuke_best",
+      "skin": "techno",
+      "sources": [
+        "eggwars/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "mmbbyyds",
+      "skin": "zane",
+      "sources": [
+        "eggwars2/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "__HAPPY__",
+      "skin": "ironman",
+      "sources": [
+        "eggwars2/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Dumbbell",
+      "skin": "strange",
+      "sources": [
+        "eggwars2/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "KusiKusa",
+      "skin": "zane",
+      "sources": [
+        "eggwars2/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Zx_Victor_xZ",
+      "skin": "aether",
+      "sources": [
+        "eggwars2/wins/topLifetime",
+        "eggwars3/wins/topLifetime",
+        "skywars/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "D56",
+      "skin": "seraphina",
+      "sources": [
+        "eggwars2/wins/topLifetime",
+        "duels_bridge/wins/topLifetime",
+        "blockhunt/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Just_Kal",
+      "skin": "zane",
+      "sources": [
+        "eggwars2/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "smokey",
+      "skin": "ethan",
+      "sources": [
+        "eggwars2/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "paasu_wisco",
+      "skin": "celeste",
+      "sources": [
+        "eggwars2/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "HT4_shadoune777_L_",
+      "skin": "glory",
+      "sources": [
+        "eggwars2/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "moka",
+      "skin": "banana",
+      "sources": [
+        "eggwars2/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "TheWitch",
+      "skin": "lexi",
+      "sources": [
+        "eggwars3/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "NathanGamer3871",
+      "skin": "jake",
+      "sources": [
+        "eggwars3/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "_Mh_",
+      "skin": "glory",
+      "sources": [
+        "eggwars3/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "quocbaooz",
+      "skin": "aether",
+      "sources": [
+        "eggwars3/wins/topLifetime",
+        "eggwars4/wins/topLifetime",
+        "spleef/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "remlin",
+      "skin": "remlin",
+      "sources": [
+        "eggwars3/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "bunnmeomeo",
+      "skin": "aurora",
+      "sources": [
+        "eggwars3/wins/topLifetime",
+        "eggwars4/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "toki",
+      "skin": "katie",
+      "sources": [
+        "eggwars3/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "kurosibano_mame",
+      "skin": "cody",
+      "sources": [
+        "eggwars3/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "ItsWolfyX",
+      "skin": "cody",
+      "sources": [
+        "eggwars3/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Cyrilgaill",
+      "skin": "aether",
+      "sources": [
+        "eggwars4/wins/topDaily"
+      ]
+    },
+    {
+      "username": "But_Why",
+      "skin": "glory",
+      "sources": [
+        "eggwars4/wins/topDaily",
+        "eggwars4/wins/topWeekly",
+        "spleef/wins/topDaily",
+        "spleef/wins/topWeekly",
+        "skywars/wins/topDaily",
+        "skywars/wins/topWeekly",
+        "blockhunt/wins/topDaily",
+        "murder/wins/topWeekly",
+        "murder/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "_run",
+      "skin": "endoskeleton",
+      "sources": [
+        "eggwars4/wins/topDaily",
+        "eggwars4/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "_Dude_NHK_",
+      "skin": "remus",
+      "sources": [
+        "eggwars4/wins/topDaily"
+      ]
+    },
+    {
+      "username": "JohnJunior_PVMT",
+      "skin": "glory",
+      "sources": [
+        "eggwars4/wins/topDaily"
+      ]
+    },
+    {
+      "username": "Ind_Non_Stop_Gaming_",
+      "skin": "adventure",
+      "sources": [
+        "eggwars4/wins/topDaily",
+        "eggwars4/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "GLADIATOR_19",
+      "skin": "apex",
+      "sources": [
+        "eggwars4/wins/topDaily"
+      ]
+    },
+    {
+      "username": "theNERDYALIEN_2000",
+      "skin": "glory",
+      "sources": [
+        "eggwars4/wins/topDaily"
+      ]
+    },
+    {
+      "username": "ItzM7md_KING",
+      "skin": "glory",
+      "sources": [
+        "eggwars4/wins/topDaily",
+        "eggwars4/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "EnchantedCactus.KrR2",
+      "skin": "glory",
+      "sources": [
+        "eggwars4/wins/topDaily",
+        "eggwars4/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "_Maikhanh_",
+      "skin": "kyoko",
+      "sources": [
+        "eggwars4/wins/topDaily"
+      ]
+    },
+    {
+      "username": "SenpaiSpiderHT1",
+      "skin": "suit",
+      "sources": [
+        "eggwars4/wins/topDaily"
+      ]
+    },
+    {
+      "username": "phucndc73_vn",
+      "skin": "cody",
+      "sources": [
+        "eggwars4/wins/topDaily",
+        "blitzbuild/wins/topDaily"
+      ]
+    },
+    {
+      "username": "X_EntitySaintsRow_X",
+      "skin": "apex",
+      "sources": [
+        "eggwars4/wins/topDaily",
+        "eggwars4/wins/topWeekly",
+        "murder/wins/topWeekly",
+        "murder/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Mr_Payback",
+      "skin": "vain",
+      "sources": [
+        "eggwars4/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "Xx_Amelia_xX",
+      "skin": "katie",
+      "sources": [
+        "eggwars4/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "Winter_Cooler",
+      "skin": "galactus",
+      "sources": [
+        "eggwars4/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "MagicRainbow",
+      "skin": "remus",
+      "sources": [
+        "eggwars4/wins/topWeekly",
+        "spleef/wins/topDaily"
+      ]
+    },
+    {
+      "username": "Xx_8_u_aprex_xX",
+      "skin": "glory",
+      "sources": [
+        "eggwars4/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "SharpTurtle.Nt7f",
+      "skin": "levi",
+      "sources": [
+        "eggwars4/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "UrMommyDotComy_YT",
+      "skin": "aether",
+      "sources": [
+        "eggwars4/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "RYOSUKE_Japan",
+      "skin": "finn",
+      "sources": [
+        "eggwars4/wins/topWeekly",
+        "blockhunt/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "FastWolf",
+      "skin": "sara",
+      "sources": [
+        "eggwars4/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "Kevincito",
+      "skin": "alice",
+      "sources": [
+        "eggwars4/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "MaxiumMaster",
+      "skin": "snowflake-dancer",
+      "sources": [
+        "eggwars4/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Zz_im_yuiki_zZ",
+      "skin": "tester",
+      "sources": [
+        "eggwars4/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "GAMER718",
+      "skin": "glory",
+      "sources": [
+        "eggwars4/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "_dio_tez_",
+      "skin": "jake",
+      "sources": [
+        "eggwars4/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "BLACK_FURBALL",
+      "skin": "hutao",
+      "sources": [
+        "eggwars4/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Nelli",
+      "skin": "hutao",
+      "sources": [
+        "eggwars4/wins/topLifetime",
+        "spleef/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "CharmingBread.zBju",
+      "skin": "finn",
+      "sources": [
+        "eggwars4/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "DarkWhisper",
+      "skin": "seraphina",
+      "sources": [
+        "spleef/wins/topDaily",
+        "spleef/wins/topWeekly",
+        "blitzbuild/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "Itsumi_Games",
+      "skin": "cody",
+      "sources": [
+        "spleef/wins/topDaily",
+        "spleef/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "PisxCubic",
+      "skin": "finn",
+      "sources": [
+        "spleef/wins/topDaily"
+      ]
+    },
+    {
+      "username": "HDMD",
+      "skin": "ariel",
+      "sources": [
+        "spleef/wins/topDaily"
+      ]
+    },
+    {
+      "username": "Itz_TRIPLE_GGS_xD_",
+      "skin": "glory",
+      "sources": [
+        "spleef/wins/topDaily",
+        "spleef/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "XChocoZz.",
+      "skin": "nova",
+      "sources": [
+        "spleef/wins/topDaily",
+        "spleef/wins/topWeekly",
+        "duels_bridge/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "ItzFrostyNation",
+      "skin": "aether",
+      "sources": [
+        "spleef/wins/topDaily"
+      ]
+    },
+    {
+      "username": "oatmeal_YT",
+      "skin": "galactus",
+      "sources": [
+        "spleef/wins/topDaily"
+      ]
+    },
+    {
+      "username": "FireTurtle.cbZP",
+      "skin": "zane",
+      "sources": [
+        "spleef/wins/topDaily",
+        "spleef/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "mollyssss",
+      "skin": "sara",
+      "sources": [
+        "spleef/wins/topDaily"
+      ]
+    },
+    {
+      "username": "Kaivalya_Jaden_MAN",
+      "skin": "galactus",
+      "sources": [
+        "spleef/wins/topDaily"
+      ]
+    },
+    {
+      "username": "Ellie34",
+      "skin": "ember",
+      "sources": [
+        "spleef/wins/topDaily"
+      ]
+    },
+    {
+      "username": "CDUB_",
+      "skin": "vain",
+      "sources": [
+        "spleef/wins/topDaily"
+      ]
+    },
+    {
+      "username": "_Entity303_",
+      "skin": "aether",
+      "sources": [
+        "spleef/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "Legends_PRO",
+      "skin": "remus",
+      "sources": [
+        "spleef/wins/topWeekly",
+        "blockhunt/wins/topDaily",
+        "blockhunt/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "NAGASH",
+      "skin": "finn",
+      "sources": [
+        "spleef/wins/topWeekly",
+        "skywars/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "WhitePumper",
+      "skin": "vain",
+      "sources": [
+        "spleef/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "R_T_J_",
+      "skin": "suit",
+      "sources": [
+        "spleef/wins/topWeekly",
+        "duels_bridge/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "ssprww2x",
+      "skin": "adventure",
+      "sources": [
+        "spleef/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "ITzLinh_cuteX",
+      "skin": "mittens",
+      "sources": [
+        "spleef/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "ZillianWolfet",
+      "skin": "raven",
+      "sources": [
+        "spleef/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Levi_VIP",
+      "skin": "levi",
+      "sources": [
+        "spleef/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Xx_Silent_Killer_xX",
+      "skin": "finn",
+      "sources": [
+        "spleef/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "EnchantedStar",
+      "skin": "vain",
+      "sources": [
+        "spleef/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "ItzDieselyX",
+      "skin": "bob",
+      "sources": [
+        "spleef/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Xx_Master_Queen_xX",
+      "skin": "lexi",
+      "sources": [
+        "spleef/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "S1mplesProphecy",
+      "skin": "vindicate",
+      "sources": [
+        "spleef/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "pls_help_me2",
+      "skin": "nova",
+      "sources": [
+        "spleef/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Staristrolyx_YT",
+      "skin": "aether",
+      "sources": [
+        "spleef/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "_GODMAKER_",
+      "skin": "aether",
+      "sources": [
+        "spleef/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Dreamy1corpiion_OwO",
+      "skin": "cody",
+      "sources": [
+        "spleef/wins/topLifetime",
+        "blockhunt/wins/topLifetime",
+        "blitzbuild/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "MineMus",
+      "skin": "ethan",
+      "sources": [
+        "duels_normal/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "TheKingSMP_Evolved",
+      "skin": "bob",
+      "sources": [
+        "duels_normal/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "MineCats",
+      "skin": "cat",
+      "sources": [
+        "duels_normal/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Botless",
+      "skin": "qhyun",
+      "sources": [
+        "duels_normal/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Pushpa_Raj",
+      "skin": "bob",
+      "sources": [
+        "duels_normal/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Botleast",
+      "skin": "mittens",
+      "sources": [
+        "duels_normal/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Happiness2244",
+      "skin": "holly",
+      "sources": [
+        "duels_normal/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Architect",
+      "skin": "transformer",
+      "sources": [
+        "duels_normal/wins/topLifetime"
+      ]
+    },
+    {
+      "username": ".____.",
+      "skin": "bob",
+      "sources": [
+        "duels_normal/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Tia",
+      "skin": "nova",
+      "sources": [
+        "duels_normal/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "phoon",
+      "skin": "bob",
+      "sources": [
+        "duels_normal/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "MC_RainbowAmy",
+      "skin": "aurora",
+      "sources": [
+        "duels_bridge/wins/topDaily",
+        "duels_bridge/wins/topWeekly",
+        "duels_bridge/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Not_DashSMP",
+      "skin": "aether",
+      "sources": [
+        "duels_bridge/wins/topDaily",
+        "duels_bridge/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "YUSUF_TEE",
+      "skin": "galactus",
+      "sources": [
+        "duels_bridge/wins/topDaily"
+      ]
+    },
+    {
+      "username": "hazem3mk",
+      "skin": "strange",
+      "sources": [
+        "duels_bridge/wins/topDaily"
+      ]
+    },
+    {
+      "username": "DREAMTEAM12",
+      "skin": "vain",
+      "sources": [
+        "duels_bridge/wins/topDaily",
+        "duels_bridge/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "FancyPizza.UfDH",
+      "skin": "transformer",
+      "sources": [
+        "duels_bridge/wins/topDaily"
+      ]
+    },
+    {
+      "username": "hamza3mk000",
+      "skin": "levi",
+      "sources": [
+        "duels_bridge/wins/topDaily"
+      ]
+    },
+    {
+      "username": "JJSkyyy",
+      "skin": "thebiggelo",
+      "sources": [
+        "duels_bridge/wins/topDaily"
+      ]
+    },
+    {
+      "username": "Metaldeer",
+      "skin": "corrupted",
+      "sources": [
+        "duels_bridge/wins/topDaily"
+      ]
+    },
+    {
+      "username": "ErraticCat.tOAe",
+      "skin": "levi",
+      "sources": [
+        "duels_bridge/wins/topDaily"
+      ]
+    },
+    {
+      "username": "DreamyRocket.biay",
+      "skin": "bob",
+      "sources": [
+        "duels_bridge/wins/topDaily"
+      ]
+    },
+    {
+      "username": "King4no1_CS2",
+      "skin": "jake",
+      "sources": [
+        "duels_bridge/wins/topDaily"
+      ]
+    },
+    {
+      "username": "GAMERNAT",
+      "skin": "georgenotfound",
+      "sources": [
+        "duels_bridge/wins/topDaily"
+      ]
+    },
+    {
+      "username": "Bob_Slicer_Of_Noobz",
+      "skin": "zane",
+      "sources": [
+        "duels_bridge/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "Averagepvper",
+      "skin": "techno",
+      "sources": [
+        "duels_bridge/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "Dolp9hin",
+      "skin": "aether",
+      "sources": [
+        "duels_bridge/wins/topWeekly",
+        "blitzbuild/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "Jonaddan",
+      "skin": "apex",
+      "sources": [
+        "duels_bridge/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "the_sigma123",
+      "skin": "glory",
+      "sources": [
+        "duels_bridge/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "LukiGamer2018",
+      "skin": "aether",
+      "sources": [
+        "duels_bridge/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "Iman_Gamer_XD",
+      "skin": "zane",
+      "sources": [
+        "duels_bridge/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "LoudFury.9Od1",
+      "skin": "glory",
+      "sources": [
+        "duels_bridge/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "LilRevive",
+      "skin": "glory",
+      "sources": [
+        "duels_bridge/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Helix_Retired",
+      "skin": "glory",
+      "sources": [
+        "duels_bridge/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Dark_crystal",
+      "skin": "glory",
+      "sources": [
+        "duels_bridge/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Saraaa",
+      "skin": "klee",
+      "sources": [
+        "duels_bridge/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "KingXD_",
+      "skin": "custom:c7e3cf72-0263-453e-a00e-568112a9c748",
+      "sources": [
+        "duels_bridge/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "karrigan",
+      "skin": "adventure",
+      "sources": [
+        "duels_bridge/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "RBW_PUPS_2",
+      "skin": "nova",
+      "sources": [
+        "duels_bridge/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Neskovic",
+      "skin": "glory",
+      "sources": [
+        "duels_bridge/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "CrazyDonut_ECU_PRIME",
+      "skin": "galactus",
+      "sources": [
+        "duels_bridge/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "_Alt_F4_",
+      "skin": "kyoko",
+      "sources": [
+        "skywars/wins/topDaily",
+        "skywars/wins/topWeekly",
+        "skywars/wins/topLifetime",
+        "blitzbuild/wins/topDaily",
+        "blitzbuild/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "I_AM_DEATH_1",
+      "skin": "levi",
+      "sources": [
+        "skywars/wins/topDaily",
+        "skywars/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "_Groxx_",
+      "skin": "vain",
+      "sources": [
+        "skywars/wins/topDaily"
+      ]
+    },
+    {
+      "username": "moth_i3",
+      "skin": "hutao",
+      "sources": [
+        "skywars/wins/topDaily",
+        "skywars/wins/topWeekly",
+        "skywars/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Hero_008",
+      "skin": "transformer",
+      "sources": [
+        "skywars/wins/topDaily",
+        "blockhunt/wins/topDaily",
+        "blockhunt/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "xBanditx",
+      "skin": "hutao",
+      "sources": [
+        "skywars/wins/topDaily",
+        "skywars/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "flamefragsbrother",
+      "skin": "georgenotfound",
+      "sources": [
+        "skywars/wins/topDaily"
+      ]
+    },
+    {
+      "username": "Homelander227",
+      "skin": "custom:3a3e826d-e69e-4baf-b168-6519b6194a29",
+      "sources": [
+        "skywars/wins/topDaily",
+        "skywars/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "Norisk67Br",
+      "skin": "jake",
+      "sources": [
+        "skywars/wins/topDaily"
+      ]
+    },
+    {
+      "username": "kaka1111",
+      "skin": "bob",
+      "sources": [
+        "skywars/wins/topDaily"
+      ]
+    },
+    {
+      "username": "RealMonster333",
+      "skin": "adventure",
+      "sources": [
+        "skywars/wins/topDaily",
+        "skywars/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "Immortal999",
+      "skin": "seraphina",
+      "sources": [
+        "skywars/wins/topDaily"
+      ]
+    },
+    {
+      "username": "O_Cara_Da_Cartola_XD",
+      "skin": "chris",
+      "sources": [
+        "skywars/wins/topDaily"
+      ]
+    },
+    {
+      "username": "ITzArhan",
+      "skin": "finn",
+      "sources": [
+        "skywars/wins/topWeekly",
+        "skywars/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "I_am_not_hacking",
+      "skin": "levi",
+      "sources": [
+        "skywars/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "Mia_The_Grappler",
+      "skin": "hutao",
+      "sources": [
+        "skywars/wins/topWeekly",
+        "blitzbuild/wins/topDaily"
+      ]
+    },
+    {
+      "username": "Pumpkin_Ghost",
+      "skin": "suit",
+      "sources": [
+        "skywars/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "_nfi_zenin_",
+      "skin": "levi",
+      "sources": [
+        "skywars/wins/topWeekly",
+        "murder/wins/topWeekly",
+        "murder/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "aqua4321",
+      "skin": "hutao",
+      "sources": [
+        "skywars/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "freaky_fireball",
+      "skin": "adventure",
+      "sources": [
+        "skywars/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "soulful",
+      "skin": "glory",
+      "sources": [
+        "skywars/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "remedy",
+      "skin": "glory",
+      "sources": [
+        "skywars/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Hitle_Multi",
+      "skin": "aurora",
+      "sources": [
+        "skywars/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "XxX_Ale_Prime_XxX",
+      "skin": "tester",
+      "sources": [
+        "skywars/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "zddz",
+      "skin": "endoskeleton",
+      "sources": [
+        "skywars/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Aisha_foody",
+      "skin": "kyoko",
+      "sources": [
+        "blockhunt/wins/topDaily",
+        "blockhunt/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "Dreamy1corpion_IYcz",
+      "skin": "cody",
+      "sources": [
+        "blockhunt/wins/topDaily",
+        "blockhunt/wins/topWeekly",
+        "blockhunt/wins/topLifetime",
+        "murder/wins/topWeekly",
+        "murder/wins/topLifetime",
+        "blitzbuild/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "maria_football",
+      "skin": "ganyu",
+      "sources": [
+        "blockhunt/wins/topDaily",
+        "blockhunt/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "_MrRedstone_",
+      "skin": "glory",
+      "sources": [
+        "blockhunt/wins/topDaily",
+        "blockhunt/wins/topWeekly",
+        "blitzbuild/wins/topDaily",
+        "blitzbuild/wins/topWeekly",
+        "blitzbuild/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "HappyRainbow.5Hr6",
+      "skin": "kyoko",
+      "sources": [
+        "blockhunt/wins/topDaily",
+        "blockhunt/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "Lightning_Industries",
+      "skin": "transformer",
+      "sources": [
+        "blockhunt/wins/topDaily",
+        "blockhunt/wins/topWeekly",
+        "blitzbuild/wins/topDaily"
+      ]
+    },
+    {
+      "username": "GERT1224",
+      "skin": "katie",
+      "sources": [
+        "blockhunt/wins/topDaily",
+        "blockhunt/wins/topWeekly",
+        "murder/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "_Mysterious_Shadow01",
+      "skin": "suit",
+      "sources": [
+        "blockhunt/wins/topDaily"
+      ]
+    },
+    {
+      "username": "tridebchai",
+      "skin": "remus",
+      "sources": [
+        "blockhunt/wins/topDaily"
+      ]
+    },
+    {
+      "username": "KV_",
+      "skin": "hutao",
+      "sources": [
+        "blockhunt/wins/topDaily",
+        "blockhunt/wins/topWeekly",
+        "murder/wins/topWeekly",
+        "murder/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "suscool2014",
+      "skin": "strange",
+      "sources": [
+        "blockhunt/wins/topDaily"
+      ]
+    },
+    {
+      "username": "Wind307",
+      "skin": "custom:7ac0c705-77d4-4188-b4e1-630ecaa4fe6f",
+      "sources": [
+        "blockhunt/wins/topDaily"
+      ]
+    },
+    {
+      "username": "Legends_SIS",
+      "skin": "ariel",
+      "sources": [
+        "blockhunt/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "DevilPunk.9NNW",
+      "skin": "suit",
+      "sources": [
+        "blockhunt/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "EpicRainbow.7SON",
+      "skin": "raven",
+      "sources": [
+        "blockhunt/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "XXXTENTACION_",
+      "skin": "cody",
+      "sources": [
+        "blockhunt/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Aegon",
+      "skin": "chris",
+      "sources": [
+        "blockhunt/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Xx_Santiago_Gamer_xX",
+      "skin": "zane",
+      "sources": [
+        "blockhunt/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Professional_RU_EN",
+      "skin": "galactus",
+      "sources": [
+        "blockhunt/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Rhaenys",
+      "skin": "sara",
+      "sources": [
+        "blockhunt/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "tsuyuri_kanao",
+      "skin": "georgenotfound",
+      "sources": [
+        "blockhunt/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "feysal_124",
+      "skin": "glory",
+      "sources": [
+        "blockhunt/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Bjork",
+      "skin": "diana",
+      "sources": [
+        "blockhunt/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "AstralGoat.yf8H",
+      "skin": "james",
+      "sources": [
+        "blockhunt/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Duckyzo",
+      "skin": "hutao",
+      "sources": [
+        "blockhunt/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Shinzo",
+      "skin": "hutao",
+      "sources": [
+        "blockhunt/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "ajfdisoj",
+      "skin": "endoskeleton",
+      "sources": [
+        "blockhunt/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "ItzStryker",
+      "skin": "glory",
+      "sources": [
+        "murder/wins/topWeekly",
+        "murder/wins/topLifetime",
+        "blitzbuild/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "GizemLo_1545",
+      "skin": "katie",
+      "sources": [
+        "murder/wins/topWeekly",
+        "murder/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "_Wie_nho_Nh_",
+      "skin": "celeste",
+      "sources": [
+        "murder/wins/topWeekly",
+        "murder/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "PrinceEgo",
+      "skin": "levi",
+      "sources": [
+        "murder/wins/topWeekly",
+        "murder/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Siiam_Artist",
+      "skin": "vain",
+      "sources": [
+        "murder/wins/topWeekly",
+        "murder/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "elgabriel_123exe",
+      "skin": "suit",
+      "sources": [
+        "murder/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "Jhanpow",
+      "skin": "glory",
+      "sources": [
+        "murder/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "GreenSushi.ZzEm",
+      "skin": "ganyu",
+      "sources": [
+        "murder/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "ItsImperio",
+      "skin": "remlin",
+      "sources": [
+        "murder/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Kurokaa",
+      "skin": "endoskeleton",
+      "sources": [
+        "murder/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Pauloo24",
+      "skin": "ironman",
+      "sources": [
+        "murder/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "JonJones",
+      "skin": "katie",
+      "sources": [
+        "blitzbuild/wins/topDaily",
+        "blitzbuild/wins/topWeekly",
+        "blitzbuild/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Xx_GoldGhost_xX",
+      "skin": "georgenotfound",
+      "sources": [
+        "blitzbuild/wins/topDaily"
+      ]
+    },
+    {
+      "username": "Sc7ther",
+      "skin": "aether",
+      "sources": [
+        "blitzbuild/wins/topDaily"
+      ]
+    },
+    {
+      "username": "Sonic.EXE_",
+      "skin": "snow-scout",
+      "sources": [
+        "blitzbuild/wins/topDaily"
+      ]
+    },
+    {
+      "username": "XxX_OG_Huy_XxX",
+      "skin": "cody",
+      "sources": [
+        "blitzbuild/wins/topDaily"
+      ]
+    },
+    {
+      "username": "SneakyBurrito2983732",
+      "skin": "transformer",
+      "sources": [
+        "blitzbuild/wins/topDaily"
+      ]
+    },
+    {
+      "username": "ClassyGrandma.rfD2",
+      "skin": "glory",
+      "sources": [
+        "blitzbuild/wins/topDaily"
+      ]
+    },
+    {
+      "username": "MoonAlien.1YdI",
+      "skin": "alice",
+      "sources": [
+        "blitzbuild/wins/topDaily"
+      ]
+    },
+    {
+      "username": "DevilDream.KEX5",
+      "skin": "vain",
+      "sources": [
+        "blitzbuild/wins/topDaily"
+      ]
+    },
+    {
+      "username": "anguirus1",
+      "skin": "transformer",
+      "sources": [
+        "blitzbuild/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "China_long_live",
+      "skin": "finn",
+      "sources": [
+        "blitzbuild/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "_danshi_",
+      "skin": "techno",
+      "sources": [
+        "blitzbuild/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "real_mubashir",
+      "skin": "snow-scout",
+      "sources": [
+        "blitzbuild/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "Xx_zero01_xX",
+      "skin": "glory",
+      "sources": [
+        "blitzbuild/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "WideCloud.dvd2",
+      "skin": "sara",
+      "sources": [
+        "blitzbuild/wins/topWeekly"
+      ]
+    },
+    {
+      "username": "TheLuminousStar",
+      "skin": "vain",
+      "sources": [
+        "blitzbuild/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Parkour_Potato_Neuil",
+      "skin": "zane",
+      "sources": [
+        "blitzbuild/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "YEMOGASGULIN",
+      "skin": "zane",
+      "sources": [
+        "blitzbuild/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "FancyInvader_jmvU",
+      "skin": "ember",
+      "sources": [
+        "blitzbuild/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Dereck_Matias",
+      "skin": "glory",
+      "sources": [
+        "blitzbuild/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Enchanted_Ghost",
+      "skin": "zane",
+      "sources": [
+        "blitzbuild/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "Xx_Shinobu_Kocho_xX",
+      "skin": "nova",
+      "sources": [
+        "blitzbuild/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "_Electric_Mouse_",
+      "skin": "suit",
+      "sources": [
+        "blitzbuild/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "MuslimHafiz_Pakistan",
+      "skin": "zane",
+      "sources": [
+        "blitzbuild/wins/topLifetime"
+      ]
+    },
+    {
+      "username": "iDeby",
+      "skin": "heather",
+      "sources": [
+        "blitzbuild/wins/topLifetime"
+      ]
+    }
+  ]
 }
