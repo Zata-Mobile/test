@@ -1,184 +1,288 @@
 {
-  "test": "Miniblox public API diagnostic",
-  "checkedAt": "2026-12-23T09:08:55.558Z",
+  "test": "Miniblox server owner existence check",
+  "checkedAt": "2026-12-23T09:17:02.636Z",
   "credentialsSent": false,
-  "serverList": {
-    "status": 200,
-    "ok": true,
-    "responseKeys": [
-      "servers",
-      "modeTrending",
-      "modePlays"
-    ],
+  "summary": {
     "serverCount": 114,
-    "serverEntryKeys": [
-      "alwaysStayOn",
-      "category",
-      "creatorTier",
-      "dormant",
-      "followers",
-      "gameMode",
-      "genres",
-      "hasMods",
-      "id",
-      "inviteCode",
-      "isNew",
-      "maxPlayers",
-      "modeKey",
-      "ownerRank",
-      "ownerUsername",
-      "planetId",
-      "playerCount",
-      "plays",
-      "popularityRank",
-      "retentionRank",
-      "risingRank",
-      "scriptingEnabled",
-      "splashArtUrl",
-      "timeAllocated",
-      "worldName",
-      "worldType"
-    ],
-    "error": null
+    "uniqueOwnerCount": 67,
+    "activeServerCount": 81,
+    "activeOwnerCount": 43,
+    "ownerProfilesChecked": 12,
+    "foundProfiles": 12,
+    "missingProfiles": 0
   },
-  "profiles": [
+  "activeServers": [
     {
-      "requestedName": "ZataBug",
-      "status": 200,
-      "found": true,
-      "playerKeys": [
-        "duels_bridge",
-        "eggwars2",
-        "eggwars4",
-        "kitpvp",
-        "oitq",
-        "pvp",
-        "skywars",
-        "spleef",
-        "blockhunt",
-        "playtime",
-        "profile",
-        "badges",
-        "creator"
-      ],
-      "profileKeys": [
-        "username",
-        "uuid",
-        "skin",
-        "rank",
-        "level",
-        "total_xp",
-        "total_xp_to_next_level",
-        "needed_xp_to_next_level",
-        "cape",
-        "memberSince",
-        "topCreator"
-      ],
-      "uuid": "da883673-5046-49b5-b8e5-b2bf1e6399f5",
-      "canonicalName": "ZataBug",
-      "cosmetics": {
-        "skin": {
-          "present": true,
-          "value": "endoskeleton"
-        },
-        "cape": {
-          "present": true,
-          "value": "skulk"
-        },
-        "hat": {
-          "present": false,
-          "value": null
-        },
-        "glasses": {
-          "present": false,
-          "value": null
-        },
-        "scarf": {
-          "present": false,
-          "value": null
-        },
-        "aura": {
-          "present": false,
-          "value": null
-        },
-        "trail": {
-          "present": false,
-          "value": null
-        }
-      }
+      "id": "planet-2knqn-hppvx",
+      "planetId": 3046973,
+      "worldName": "\\flair\\ Crystal PvP \\reset\\\\jumble\\a",
+      "ownerUsername": "peruru",
+      "playerCount": 6,
+      "maxPlayers": 56,
+      "category": "planets",
+      "worldType": "FLAT"
     },
     {
-      "requestedName": "remlin",
-      "status": 200,
+      "id": "planet-2knqn-vdvgm",
+      "planetId": 3124620,
+      "worldName": "Creative mode!",
+      "ownerUsername": "GoldZombie.z2y0",
+      "playerCount": 4,
+      "maxPlayers": 24,
+      "category": "planets",
+      "worldType": "FLAT"
+    },
+    {
+      "id": "large-7j7ls-hdm2v",
+      "planetId": 3082857,
+      "worldName": "NEW KIT PVP JAPAN",
+      "ownerUsername": "lovenium",
+      "playerCount": 17,
+      "maxPlayers": 48,
+      "category": "planets",
+      "worldType": "VOID"
+    },
+    {
+      "id": "large-7j7ls-gqn5h",
+      "planetId": null,
+      "worldName": "♾ Infinity (Easy)",
+      "ownerUsername": null,
+      "playerCount": 6,
+      "maxPlayers": 16,
+      "category": "survival",
+      "worldType": "NORMAL"
+    },
+    {
+      "id": "large-7j7ls-zxpht",
+      "planetId": null,
+      "worldName": "🌒 Eclipse (Normal)",
+      "ownerUsername": null,
+      "playerCount": 1,
+      "maxPlayers": 16,
+      "category": "survival",
+      "worldType": "NORMAL"
+    },
+    {
+      "id": "large-7j7ls-54drb",
+      "planetId": null,
+      "worldName": "🌈 Radiance (Superflat)",
+      "ownerUsername": null,
+      "playerCount": 14,
+      "maxPlayers": 40,
+      "category": "creative",
+      "worldType": "FLAT"
+    },
+    {
+      "id": "large-7j7ls-69rgb",
+      "planetId": null,
+      "worldName": "🌟 Starhaven (Normal)",
+      "ownerUsername": null,
+      "playerCount": 9,
+      "maxPlayers": 16,
+      "category": "survival",
+      "worldType": "NORMAL"
+    },
+    {
+      "id": "large-7j7ls-c8sjp",
+      "planetId": 3092789,
+      "worldName": "\\aqua+snow\\𝐓𝐇𝐄 𝐊𝐈𝐍𝐆 𝐒𝐌𝐏: 𝐄𝐕𝐎𝐋𝐕𝐄𝐃❄",
+      "ownerUsername": "TheKingSMPBot",
+      "playerCount": 11,
+      "maxPlayers": 40,
+      "category": "planets",
+      "worldType": "NORMAL"
+    },
+    {
+      "id": "planet-2knqn-ncq9p",
+      "planetId": 3116184,
+      "worldName": "\\aqua+blue\\Parkuor \\shinyup\\\\red+black\\\\jumble\\ccc",
+      "ownerUsername": "GentleUnicorn.zPx3",
+      "playerCount": 7,
+      "maxPlayers": 48,
+      "category": "planets",
+      "worldType": "FLAT"
+    },
+    {
+      "id": "planet-2knqn-7qx7x",
+      "planetId": 2993647,
+      "worldName": "Survival, but breaking 1 block drops 64 items real",
+      "ownerUsername": "shark_thong_minh_vn",
+      "playerCount": 1,
+      "maxPlayers": 40,
+      "category": "planets",
+      "worldType": "NORMAL"
+    },
+    {
+      "id": "large-7j7ls-52wbf",
+      "planetId": null,
+      "worldName": "🚀 Odyssey (Easy)",
+      "ownerUsername": null,
+      "playerCount": 3,
+      "maxPlayers": 16,
+      "category": "survival",
+      "worldType": "NORMAL"
+    },
+    {
+      "id": "planet-2knqn-bjzqt",
+      "planetId": 3070106,
+      "worldName": "\\glow\\\\shinyup\\\\red\\LAPATA SMP || S4 [LifeSteal]",
+      "ownerUsername": "GameM4N_x0s",
+      "playerCount": 1,
+      "maxPlayers": 40,
+      "category": "planets",
+      "worldType": "NORMAL"
+    },
+    {
+      "id": "planet-2knqn-fxmzg",
+      "planetId": 2970905,
+      "worldName": "\\gray+lightgray\\\\shiny\\Stone Drops OP Items",
+      "ownerUsername": "Pak_Muhammad_Ayaan6",
+      "playerCount": 3,
+      "maxPlayers": 31,
+      "category": "planets",
+      "worldType": "NORMAL"
+    },
+    {
+      "id": "planet-2knqn-hhbdx",
+      "planetId": 3073851,
+      "worldName": "\\red+white\\UnstableSMP\\lime+cyan\\ (Season 4)",
+      "ownerUsername": "Not_DashSMP",
+      "playerCount": 16,
+      "maxPlayers": 40,
+      "category": "planets",
+      "worldType": "NORMAL"
+    },
+    {
+      "id": "planet-2knqn-2qz9z",
+      "planetId": 3101574,
+      "worldName": "\\shiny\\\\white\\WELCOME TO PVP LEAGACY \\gold\\ (S2)🏆",
+      "ownerUsername": "Itz_RegBlack_",
+      "playerCount": 1,
+      "maxPlayers": 40,
+      "category": "planets",
+      "worldType": "FLAT"
+    }
+  ],
+  "profiles": [
+    {
+      "requestedName": "peruru",
+      "httpStatus": 200,
       "found": true,
-      "playerKeys": [
-        "duels_bridge",
-        "eggwars",
-        "eggwars2",
-        "eggwars3",
-        "eggwars4",
-        "kitpvp",
-        "oitq",
-        "pvp",
-        "skywars",
-        "blockhunt",
-        "spleef",
-        "blitzbuild",
-        "playtime",
-        "profile",
-        "badges",
-        "creator"
-      ],
-      "profileKeys": [
-        "username",
-        "uuid",
-        "skin",
-        "rank",
-        "level",
-        "total_xp",
-        "total_xp_to_next_level",
-        "needed_xp_to_next_level",
-        "cape",
-        "memberSince",
-        "topCreator"
-      ],
-      "uuid": "22cf6f26-f76f-4ead-8263-4d547b17af84",
-      "canonicalName": "remlin",
-      "cosmetics": {
-        "skin": {
-          "present": true,
-          "value": "remlin"
-        },
-        "cape": {
-          "present": true,
-          "value": "diamond-sword"
-        },
-        "hat": {
-          "present": false,
-          "value": null
-        },
-        "glasses": {
-          "present": false,
-          "value": null
-        },
-        "scarf": {
-          "present": false,
-          "value": null
-        },
-        "aura": {
-          "present": false,
-          "value": null
-        },
-        "trail": {
-          "present": false,
-          "value": null
-        }
-      }
+      "uuid": "04c348b5-eae8-47e5-8c65-1e499098a5fb",
+      "canonicalName": "peruru",
+      "nameChanged": false,
+      "skin": "hutao",
+      "cape": "creator"
+    },
+    {
+      "requestedName": "GoldZombie.z2y0",
+      "httpStatus": 200,
+      "found": true,
+      "uuid": "5ed33197-f72c-4a16-a3ce-2b30a8cad580",
+      "canonicalName": "GoldZombie.z2y0",
+      "nameChanged": false,
+      "skin": "chris",
+      "cape": "none"
+    },
+    {
+      "requestedName": "lovenium",
+      "httpStatus": 200,
+      "found": true,
+      "uuid": "b57d7d24-e430-4451-98ff-899d0e8d80ad",
+      "canonicalName": "lovenium",
+      "nameChanged": false,
+      "skin": "holly",
+      "cape": "amethyst"
+    },
+    {
+      "requestedName": "TheKingSMPBot",
+      "httpStatus": 200,
+      "found": true,
+      "uuid": "037bf67e-58df-45c5-bcb0-3d83ae2f9c4c",
+      "canonicalName": "TheKingSMPBot",
+      "nameChanged": false,
+      "skin": "custom:037bf67e-58df-45c5-bcb0-3d83ae2f9c4c",
+      "cape": "none"
+    },
+    {
+      "requestedName": "GentleUnicorn.zPx3",
+      "httpStatus": 200,
+      "found": true,
+      "uuid": "d42ccce4-21a2-4e4a-b345-ca798db0f4d4",
+      "canonicalName": "GentleUnicorn.zPx3",
+      "nameChanged": false,
+      "skin": "apex",
+      "cape": "crimson-voyager"
+    },
+    {
+      "requestedName": "shark_thong_minh_vn",
+      "httpStatus": 200,
+      "found": true,
+      "uuid": "fd19121b-22af-40bd-a96d-2bd0af5083ba",
+      "canonicalName": "shark_thong_minh_vn",
+      "nameChanged": false,
+      "skin": "tester",
+      "cape": "frost-crystal"
+    },
+    {
+      "requestedName": "GameM4N_x0s",
+      "httpStatus": 200,
+      "found": true,
+      "uuid": "50d677e5-caee-4092-b3ff-53872ad04004",
+      "canonicalName": "GameM4N_x0s",
+      "nameChanged": false,
+      "skin": "zane",
+      "cape": "cow"
+    },
+    {
+      "requestedName": "Pak_Muhammad_Ayaan6",
+      "httpStatus": 200,
+      "found": true,
+      "uuid": "19ed9c3f-1c40-4b1f-9814-ed710e8145f0",
+      "canonicalName": "Pak_Muhammad_Ayaan6",
+      "nameChanged": false,
+      "skin": "suit",
+      "cape": "skulk"
+    },
+    {
+      "requestedName": "Not_DashSMP",
+      "httpStatus": 200,
+      "found": true,
+      "uuid": "70f174ab-df39-4cac-8a30-5d3bed0cccac",
+      "canonicalName": "Not_DashSMP",
+      "nameChanged": false,
+      "skin": "aether",
+      "cape": "icicle"
+    },
+    {
+      "requestedName": "Itz_RegBlack_",
+      "httpStatus": 200,
+      "found": true,
+      "uuid": "0a6f76b2-bf36-4ee5-b54c-8d5a1400a017",
+      "canonicalName": "Itz_RegBlack_",
+      "nameChanged": false,
+      "skin": "cody",
+      "cape": "crimson-voyager"
+    },
+    {
+      "requestedName": "deadatlantis",
+      "httpStatus": 200,
+      "found": true,
+      "uuid": "8b022b68-4183-4667-a086-cb0dca3d2b65",
+      "canonicalName": "deadatlantis",
+      "nameChanged": false,
+      "skin": "vain",
+      "cape": "withered"
+    },
+    {
+      "requestedName": "wemmbuv2",
+      "httpStatus": 200,
+      "found": true,
+      "uuid": "05f6df2f-505b-4901-8b2f-5c5819f51d18",
+      "canonicalName": "wemmbuv2",
+      "nameChanged": false,
+      "skin": "chris",
+      "cape": "wooden-sword"
     }
   ]
 }
-
-
-
-
-
